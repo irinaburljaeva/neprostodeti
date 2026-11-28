@@ -222,6 +222,7 @@
   .b-tpl b{display:block;font-size:14.5px;line-height:1.3}
   .b-tpl .sub{font-size:12.5px;color:var(--muted);display:block;margin:3px 0 10px}
   .tpl-open{border:none;background:var(--terracotta);color:#fff;border-radius:12px;padding:10px 14px;font:inherit;font-weight:700;font-size:14px;cursor:pointer}
+  .tpl-print{display:block;margin-top:8px;border:none;background:transparent;color:var(--terracotta);font:inherit;font-weight:700;font-size:13.5px;cursor:pointer;padding:4px 0}
   .tpl-ov{position:fixed;inset:0;z-index:75;background:#EDE5D8;display:none;flex-direction:column}
   .tpl-ov.show{display:flex}
   .tpl-bar{display:flex;align-items:center;gap:10px;padding:12px 14px;background:var(--paper);border-bottom:1px solid var(--line)}
@@ -6330,8 +6331,18 @@ const TEMPLATES = {
       [210,861,822],[210,861,855],[236,878,968],[236,878,1002],[275,879,1117],[275,879,1151],
       [288,420,1437,"date"],[580,886,1437,"name"]
     ]
+  },
+  day6: {   // «Праздник пахнет…» — файл в репозитории
+    src: "B0CF2C37-61EC-4B0B-B090-E1A604E8B268.png", w: 1536, h: 1024, lh: 76, save: "prazdnik-pahnet.jpg",
+    fields: [[285,1295,617]]
+  },
+  day7: {   // «Маленькая мечта — первый шаг» — файл в репозитории
+    src: "4C8B0730-8D84-4AF9-B26E-2DE9FCCB0C60.png", w: 1055, h: 1491, lh: 56, save: "malenkaya-mechta.jpg",
+    fields: [[136,920,506],[136,920,565],[136,920,625],[136,920,686],[136,920,746],[136,920,806],
+             [136,920,866],[136,920,925],[136,920,983],[153,920,1043],[180,920,1099]]
   }
 };
+const tplSrc = T => T.src || $(T.imgId).src;
 
 /* =====================================================================
    2. ЗАДАНИЯ
@@ -6609,6 +6620,11 @@ TASKS[1].image = "img-day2-jar";                                   // карти
 TASKS[1].materialUrl = "EAF82E47-F85D-489B-A625-3771455E8416.png"; // файл с карточками в том же репозитории
 TASKS[1].materialBtn = "🖨 Открыть карточки";
 TASKS[3].bonusVideo = "https://kinescope.io/jwKPG2uBHuryfrQAo4bRGH"; // дополнительное видео в бонусе 4 дня
+TASKS[5].template = "day6";
+TASKS[6].template = "day7";
+TASKS[4].materialUrl = "C88BD726-D80E-49F6-A4A9-88AB3A0D0114.png";   // билеты в домашний кинотеатр
+TASKS[4].materialBtn = "🎟 Открыть билеты";
+TASKS[4].materialSub = "Распечатайте билеты для вашего домашнего кинотеатра";
 TASKS[2].frame = "CB4FC09A-4E21-45A7-A1C1-710147502982.png";       // рамка: фото мамы подставляется в окошко рамки
 TASKS[2].materialUrl = TASKS[2].frame;
 TASKS[2].materialBtn = "🖨 Открыть пустую рамку";
@@ -6731,16 +6747,18 @@ function showModal(n){
   }
   if(t.template){
     const T = TEMPLATES[t.template], filled = Object.values(state.tpl[n] || {}).filter(v => v && v.trim()).length;
-    html += `<div class="block b-tpl"><img src="${$(T.imgId).src}" alt=""><div><b>${t.material || "Карточка"}</b>
-      <span class="sub">${filled ? `Заполнено строк: ${filled} из ${T.fields.length}` : "Заполните прямо здесь — или сохраните и распечатайте"}</span>
-      <button class="tpl-open" id="tplOpen">✍️ ${filled ? "Продолжить заполнять" : "Заполнить карточку"}</button></div></div>`;
+    html += `<div class="block b-tpl"><img src="${tplSrc(T)}" alt=""><div><b>${t.material || "Карточка"}</b>
+      <span class="sub">${filled ? `Заполнено строк: ${filled} из ${T.fields.length}` : "Заполните прямо здесь — или распечатайте и впишите от руки"}</span>
+      <button class="tpl-open" id="tplOpen">✍️ ${filled ? "Дописать" : "Заполнить здесь"}</button>
+      <button class="tpl-print" id="tplBlank">🖨 Пустая для печати</button></div></div>`;
   } else if(t.material && /\.(png|jpe?g|webp)$/i.test(t.materialUrl || "")){
     html += `<div class="block b-tpl"><img src="${t.materialUrl}" alt=""><div><b>${t.material}</b>
       <span class="sub">${t.materialSub || "Откройте, сохраните и распечатайте"}</span>
       <button class="tpl-open" id="matOpen">${t.materialBtn || "🖨 Открыть"}</button></div></div>`;
   } else if(t.material) html += `<div class="block b-mat"><span class="ic">🖨</span><div><b>${t.material}</b>${t.materialUrl ? `<a href="${t.materialUrl}" target="_blank" rel="noopener">Открыть шаблон →</a>` : `<span>Шаблон для печати появится здесь</span>`}</div></div>`;
   $("mBody").innerHTML = html;
-  if(t.template) $("tplOpen").onclick = () => openTpl(n);
+  if(t.template){ const T = TEMPLATES[t.template]; $("tplOpen").onclick = () => openTpl(n);
+    $("tplBlank").onclick = () => showImage(tplSrc(T), (T.save || "kartochka.jpg").replace(".jpg", "-pustaya.png")); }
   if($("matOpen")) $("matOpen").onclick = () => showImage(t.materialUrl, t.materialUrl.split("/").pop());
   renderAnswer(n, t);
   if(t.bonusCards) wireDeck(n);
@@ -6949,8 +6967,8 @@ let tplDay = null;
 function openTpl(n){
   tplDay = n; const T = TEMPLATES[TASKS[n-1].template], vals = state.tpl[n] ||= {};
   $("tplTitle").textContent = TASKS[n-1].material || "Карточка";
-  const card = $("tplCard"); card.innerHTML = `<img src="${$(T.imgId).src}" alt="">`;
-  const lh = 34; // высота строки на исходной картинке
+  const card = $("tplCard"); card.innerHTML = `<img src="${tplSrc(T)}" alt="">`;
+  const lh = T.lh || 34; // высота строки на исходной картинке
   T.fields.forEach(([x1, x2, y, kind], i) => {
     const inp = document.createElement("input"); inp.type = "text"; inp.className = "tpl-in";
     Object.assign(inp.style, { left: x1/T.w*100 + "%", width: (x2-x1)/T.w*100 + "%", top: (y-lh+5)/T.h*100 + "%", height: lh/T.h*100 + "%" });
@@ -6969,16 +6987,17 @@ $("tplDone").onclick = () => { closeTpl(); toast("Карточка сохран�
 $("tplSave").onclick = async () => {
   const n = tplDay, T = TEMPLATES[TASKS[n-1].template], vals = state.tpl[n] || {};
   try{ await document.fonts.load("600 40px Caveat"); }catch(e){}
-  const img = $(T.imgId), c = document.createElement("canvas"); c.width = T.w; c.height = T.h;
-  const g = c.getContext("2d"); g.drawImage(img, 0, 0, T.w, T.h); g.fillStyle = "#24365C";
+  let img; try{ img = await loadImg(tplSrc(T)); }catch(e){ toast("Не получилось загрузить шаблон"); return; }
+  const k = img.naturalWidth / T.w, c = document.createElement("canvas"); c.width = img.naturalWidth; c.height = img.naturalHeight;
+  const g = c.getContext("2d"); g.drawImage(img, 0, 0); g.fillStyle = "#24365C";
   T.fields.forEach(([x1, x2, y, kind], i) => {
     const v = (vals["f"+i] || "").trim() || (kind === "date" ? fmt(dayDate(n)) : ""); if(!v) return;
-    let fs = T.w * 0.036; const maxW = x2 - x1 - 8;
+    let fs = c.width * 0.036; const maxW = (x2 - x1 - 8) * k;
     do { g.font = `600 ${fs}px Caveat, cursive`; fs -= 1; } while(g.measureText(v).width > maxW && fs > 12);
-    g.fillText(v, x1 + 5, y - 7);
+    g.fillText(v, (x1 + 5) * k, (y - 7) * k);
   });
   const url = c.toDataURL("image/jpeg", 0.92);
-  showImage(url, "nash-dekabr.jpg");
+  showImage(url, T.save || "nash-dekabr.jpg");
   burst(innerWidth/2, innerHeight/3, 40);
 };
 function showImage(url, name){ $("tplResImg").src = url; $("tplDl").href = url; $("tplDl").download = name || "kartochka.png"; $("tplRes").classList.add("show"); }
@@ -7141,6 +7160,5 @@ render();
 </script>
 </body>
 </html>
-
 
 
