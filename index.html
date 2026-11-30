@@ -335,6 +335,68 @@
   .bub-ha:active{transform:scale(.92)}
   .bub-del{position:absolute;top:6px;right:8px;border:none;background:none;color:rgba(43,58,51,.35);font-size:20px;cursor:pointer;line-height:1}
   .who.emo{font-size:18px;padding:3px 9px}
+  /* 22 день: рецепт */
+  .rcp-sec{display:flex;justify-content:space-between;align-items:baseline;margin:4px 0 8px}
+  .rcp-sec b{font-size:15px;color:var(--pine)} .rcp-sec span{font-size:12.5px;color:var(--terracotta);font-weight:700}
+  .rcp-note{font-size:12.5px;color:var(--muted);margin:-4px 0 14px}
+  .step-card{background:#fff;border-radius:16px;padding:16px;box-shadow:inset 0 0 0 2px #E9E0D3;text-align:center;min-height:150px}
+  .step-card.in{animation:flipin .25s ease}
+  .step-e{font-size:38px;display:block;line-height:1.2}
+  .step-card b{display:block;font-family:'Lora',serif;font-size:18px;color:var(--pine);margin:4px 0 6px}
+  .step-card p{font-size:14.5px;color:var(--ink)}
+  .step-dots{display:flex;justify-content:center;gap:6px;margin:10px 0}
+  .step-dots i{width:8px;height:8px;border-radius:50%;background:#D6DEE2}
+  .step-dots i.done{background:#9FB9C3} .step-dots i.on{width:22px;border-radius:99px;background:#3E6372}
+  .step-nav{display:flex;gap:8px;margin-bottom:14px} .step-nav .pbtn{flex:0 0 34%} .step-nav .tpl-open{flex:1}
+  .pbtn:disabled{opacity:.4}
+  .safe{background:#FFF1EC;border-radius:14px;padding:0 14px;margin-bottom:12px}
+  .safe summary{list-style:none;cursor:pointer;padding:12px 0;font-weight:700;color:var(--terracotta);display:flex;justify-content:space-between}
+  .safe summary::-webkit-details-marker{display:none}
+  .safe summary span{background:var(--terracotta);color:#fff;border-radius:99px;font-size:12px;padding:1px 8px}
+  .safe ul{list-style:none;padding:0 0 12px}
+  .safe li{display:flex;gap:10px;font-size:13.5px;margin:8px 0;line-height:1.4} .safe li span{font-size:18px}
+  .q-card{background:linear-gradient(135deg,#FFF6DF,#FDE9DF);border-radius:16px;padding:14px 16px}
+  .q-card b{color:#8A5A12} .q-card p{font-size:13.5px;margin-top:6px}
+  .q-card .q-big{font-family:'Lora',serif;font-size:18px;color:var(--pine);line-height:1.35}
+  /* 25 день: образы */
+  .looks .look{flex:0 0 74%;scroll-snap-align:center;margin:0;background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 6px 16px rgba(0,0,0,.1)}
+  .look img{width:100%;aspect-ratio:1;object-fit:cover;display:block;cursor:zoom-in;background:#EDE5D8}
+  .look figcaption{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:10px 12px;font-size:13.5px}
+  .look .kw-heart{background:#FFF1EC;flex-shrink:0}
+  .look .kw-heart[aria-pressed=true]{background:var(--terracotta);color:#fff}
+  /* 26 день: небо желаний */
+  .sky{position:relative;height:230px;border-radius:18px;overflow:hidden;background:radial-gradient(ellipse at 30% 20%,#3B4F7A,#1C2540 60%,#121828);margin-bottom:12px}
+  .dust{position:absolute;width:2px;height:2px;border-radius:50%;background:#fff;opacity:.5;animation:tw 3s infinite}
+  .star{position:absolute;transform:translate(-50%,-50%);border:none;background:none;color:#FFD86B;font-size:26px;line-height:1;cursor:pointer;text-shadow:0 0 10px #FFC20E,0 0 22px rgba(255,194,14,.6);animation:tw 2.6s ease-in-out infinite;padding:4px}
+  .star.on{font-size:36px;color:#fff}
+  .star.born{animation:born 1s cubic-bezier(.2,1.5,.4,1)}
+  @keyframes tw{50%{opacity:.45}}
+  @keyframes born{0%{transform:translate(-50%,120px) scale(.3);opacity:0}100%{transform:translate(-50%,-50%) scale(1)}}
+  .sky-count{position:absolute;left:12px;bottom:10px;font-size:12px;color:rgba(255,255,255,.75)}
+  .wish-card{position:relative;background:#FFF8E6;border-radius:16px;padding:12px 16px;margin-bottom:4px;animation:liin .3s ease}
+  .wc-who{font-size:12.5px;color:#8A5A12;font-weight:700}
+  .wish-card p{font-family:'Caveat',cursive;font-weight:600;font-size:22px;color:#24365C;line-height:1.2;margin:4px 0}
+  .wc-step{font-size:13px;color:var(--pine)}
+  /* 29 день: плёнка */
+  .film{display:flex;gap:8px;background:#2A2A2A;border-radius:10px;padding:16px 8px;position:relative;margin-bottom:6px}
+  .film::before,.film::after{content:"";position:absolute;left:6px;right:6px;height:6px;background:repeating-linear-gradient(90deg,#F4EEE5 0 8px,transparent 8px 16px);opacity:.7}
+  .film::before{top:5px}.film::after{bottom:5px}
+  .fr{flex:1;min-width:0;display:flex;flex-direction:column;gap:6px}
+  .fr-pic{aspect-ratio:3/4;background:#F4EEE5;border-radius:4px;display:flex;flex-direction:column;align-items:center;justify-content:center;overflow:hidden;cursor:pointer}
+  .fr-pic img{width:100%;height:100%;object-fit:cover}
+  .fr-e{font-size:30px} .fr-add{font-size:11.5px;color:var(--muted);margin-top:4px}
+  .fr-cap{font-family:'Caveat',cursive;font-size:15px;color:#F4EEE5;text-align:center;line-height:1.1;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+  /* 31 день: новогодняя открытка */
+  .ny-card{position:relative;overflow:hidden;border-radius:20px;padding:26px 18px 18px;text-align:center;color:#fff;margin-bottom:12px;
+    background:radial-gradient(circle at 50% 0%,#3E6A5A,#2F4A3F 55%,#1F3029)}
+  .spark{position:absolute;width:4px;height:4px;border-radius:50%;background:#FFD86B;box-shadow:0 0 8px #FFC20E;animation:tw 2s infinite}
+  .ny-year{font-family:'Lora',serif;font-size:56px;line-height:1;color:#FFD86B;text-shadow:0 0 18px rgba(255,194,14,.55);display:block}
+  .ny-title{display:block;font-family:'Lora',serif;font-size:24px;margin:8px 0 6px;line-height:1.2}
+  .ny-wish{font-family:'Caveat',cursive;font-size:21px;color:#FBEFD3;line-height:1.2;margin-bottom:14px}
+  .ny-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-bottom:12px}
+  .ny-stats div{background:rgba(255,255,255,.1);border-radius:12px;padding:8px 2px;display:flex;flex-direction:column;align-items:center}
+  .ny-stats span{font-size:18px} .ny-stats b{font-family:'Lora',serif;font-size:22px;line-height:1.1;color:#FFD86B} .ny-stats small{font-size:10px;opacity:.8;line-height:1.15}
+  .ny-foot{font-size:11.5px;opacity:.7}
   .tpl-hint{text-align:center;font-size:13px;color:var(--muted);margin:14px auto 0;max-width:420px}
   .tpl-foot{display:flex;gap:8px;padding:12px 14px calc(12px + env(safe-area-inset-bottom));background:var(--paper);border-top:1px solid var(--line)}
   .tpl-foot button{flex:1;border:none;border-radius:14px;padding:14px 10px;font:inherit;font-weight:700;font-size:14.5px;cursor:pointer}
@@ -1017,7 +1079,6 @@ const TASKS = [
   task:"Подарите декабрю маленькую новизну: попробуйте непривычную настольную игру, новый маршрут до магазина, новый вид печенья или незнакомую зимнюю песню. Выбирайте вместе; не нужно делать то, что кому-то неприятно. Вечером спросите: «Что оказалось самым интересным?»",
   light:"Попробуйте один новый вкус или трек.",
   why:"Новые впечатления не обязаны быть большими, чтобы оживлять привычный день.",
-  material:"Шаблон «Наши идеи для новизны» — впишите свои варианты",
   ideas: [
     {e:"🍲", n:"Новый рецепт", d:"приготовить блюдо, которое никогда раньше не готовили"},
     {e:"🎲", n:"Настольная игра", d:"устроить вечер семейных игр"},
@@ -1044,25 +1105,27 @@ const TASKS = [
   task:"Сегодня предлагаем всей семьёй создать вкусную, яркую и полезную новогоднюю тарелку! Пусть это будет не просто угощение, а маленькое праздничное творчество. Из фруктов можно выложить ёлочку, снеговика, звезду или целую зимнюю картину!",
   light:"Попробуйте две дольки разных фруктов и выберите любимую.",
   why:"Совместное приготовление — это общение и участие, а не экзамен на аккуратность.",
-  bonus:`<h5>🍓 Что понадобится</h5><ul><li>2 мандарина</li><li>1 яблоко</li><li>1 груша</li><li>2 киви</li><li>1 банан</li><li>немного винограда или ягод</li><li>красивая большая тарелка</li></ul>
-    <p>Фрукты можно заменить на любые, которые любит ваша семья.</p>
-    <h5>⭐ Как приготовить</h5><ol>
-      <li><b>Подготовьте фрукты.</b> Тщательно вымойте руки, фрукты и ягоды под проточной водой.</li>
-      <li><b>Придумайте композицию.</b> Например, из кружочков киви можно сделать ёлочку, из банана — снеговика, а из мандариновых долек — яркие украшения.</li>
-      <li><b>Нарежьте фрукты.</b> Взрослый помогает с ножом, а ребёнок может очищать мандарины и раскладывать готовые кусочки.</li>
-      <li><b>Украсьте тарелку.</b> Дайте ребёнку возможность самому придумать, где будут располагаться фрукты.</li>
-      <li><b>Устройте семейную дегустацию!</b> Можно даже придумать название своему фруктовому шедевру.</li></ol>
-    <h5>❤ Важно! Правила безопасности</h5><ul>
-      <li>🔪 Острые ножи использует взрослый. Детям постарше можно доверить нарезку мягких фруктов безопасным ножом под присмотром.</li>
-      <li>🍇 Для детей младше 5 лет виноград и небольшие круглые ягоды необходимо разрезать вдоль на четыре части. Не предлагайте их целиком.</li>
-      <li>🍎 Твёрдые яблоки и груши для малышей нарезайте очень тонко или натирайте, учитывая возраст и навыки жевания.</li>
-      <li>🦷 Удаляйте косточки, твёрдые сердцевины и несъедобную кожуру.</li>
-      <li>⚠ Учитывайте пищевую аллергию и индивидуальную переносимость продуктов.</li>
-      <li>👶 Маленькие дети должны есть сидя и под присмотром взрослых. Не разрешайте бегать или играть с едой во рту.</li>
-      <li>🎄 Не используйте зубочистки, острые шпажки и мелкие несъедобные украшения на детской тарелке.</li></ul>
-    <h5>✨ Маленькое семейное задание</h5>
-    <p>Пока вы украшаете тарелку, поговорите: «Какой момент уходящего года был для тебя самым вкусным, радостным или счастливым?» Пусть каждый поделится одним приятным воспоминанием.</p>
-    <p>📸 А ещё обязательно сфотографируйте ваш фруктовый шедевр на память! Ведь новогоднее настроение создают не только подарки, но и простые моменты, проведённые вместе. ❤</p>` },
+  recipe: {
+    ingredients: ["2 мандарина","1 яблоко","1 груша","2 киви","1 банан","Виноград или ягоды","Большая тарелка"],
+    note: "Фрукты можно заменить на любые, которые любит ваша семья.",
+    steps: [
+      {e:"🧼", t:"Подготовьте фрукты", d:"Тщательно вымойте руки, фрукты и ягоды под проточной водой."},
+      {e:"🎄", t:"Придумайте композицию", d:"Например, из кружочков киви можно сделать ёлочку, из банана — снеговика, а из мандариновых долек — яркие украшения."},
+      {e:"🔪", t:"Нарежьте фрукты", d:"Взрослый помогает с ножом, а ребёнок может очищать мандарины и раскладывать готовые кусочки."},
+      {e:"🎨", t:"Украсьте тарелку", d:"Дайте ребёнку возможность самому придумать, где будут располагаться фрукты."},
+      {e:"🎉", t:"Устройте дегустацию!", d:"Можно даже придумать название своему фруктовому шедевру. И сфотографируйте его на память!"}
+    ],
+    safety: [
+      {e:"🔪", t:"Острые ножи использует взрослый. Детям постарше можно доверить нарезку мягких фруктов безопасным ножом под присмотром."},
+      {e:"🍇", t:"Для детей младше 5 лет виноград и небольшие круглые ягоды необходимо разрезать вдоль на четыре части. Не предлагайте их целиком."},
+      {e:"🍎", t:"Твёрдые яблоки и груши для малышей нарезайте очень тонко или натирайте, учитывая возраст и навыки жевания."},
+      {e:"🦷", t:"Удаляйте косточки, твёрдые сердцевины и несъедобную кожуру."},
+      {e:"⚠️", t:"Учитывайте пищевую аллергию и индивидуальную переносимость продуктов."},
+      {e:"👶", t:"Маленькие дети должны есть сидя и под присмотром взрослых. Не разрешайте бегать или играть с едой во рту."},
+      {e:"🎄", t:"Не используйте зубочистки, острые шпажки и мелкие несъедобные украшения на детской тарелке."}
+    ],
+    question: "Какой момент уходящего года был для тебя самым вкусным, радостным или счастливым?"
+  } },
 
 { title:"Открытка без повода", category:"kind", answer:"photo",
   task:"Вспомните человека, которому в декабре особенно приятно получить доброе слово: учителя, соседа, бабушку, друга. Сделайте вместе маленькую открытку или голосовое поздравление. Отправлять необязательно — важна сама возможность подумать о другом с теплом.",
@@ -1080,13 +1143,16 @@ const TASKS = [
   task:"Примерьте или соберите одежду, в которой каждому будет удобно встречать праздник. Не обязательно покупать новое или наряжаться торжественно. Можно выбрать одну весёлую деталь: носки со снежинками, заколку, бантик, шарф. Устройте короткий домашний показ мод, если все в настроении.",
   light:"Придумайте один праздничный аксессуар.",
   why:"Комфорт и личный выбор важнее единственно «правильного» праздничного наряда.",
-  bonus:`<p>Три идеи аксессуаров из того, что уже есть:</p><ol><li>новогодний колпак</li><li>шарф из мишуры</li><li>украшение для волос из веточек</li></ol>` },
+  looks: [
+    {img:"F1553EA4-DEC3-4487-9417-692F63078A50.png", n:"Новогодний колпак"},
+    {img:"C630441B-0B73-472A-BFF2-6D1466890F7C.png", n:"Шарф из мишуры"},
+    {img:"9E30DF6A-E3BB-49BF-A70C-6AC09783F1E3.png", n:"Украшение для волос из веточек"}
+  ] },
 
-{ title:"Желания с маленьким продолжением", category:"dreams", answer:"private",
+{ title:"Желания с маленьким продолжением", category:"dreams", answer:"wishes",
   task:"Сядьте вместе на несколько минут и помечтайте о следующем годе. Каждый может назвать одно желание: чему научиться, куда сходить, с кем чаще встречаться. Не превращайте мечту в обязательство. Если хочется, придумайте к ней один простой шаг: например, выбрать день для первого занятия.",
   light:"Загадайте желание без плана и отчёта.",
-  why:"Как говорить о мечтах без давления и обещания, что всё зависит только от нас.",
-  material:"Карточки «Мечта» и «Если захочу — первый шаг»" },
+  why:"Как говорить о мечтах без давления и обещания, что всё зависит только от нас." },
 
 { title:"Подарок январскому себе", category:"dreams", answer:"private",
   task:"Сделайте крошечный подарок себе из будущего: приготовьте книгу для январских каникул, сохраните идею прогулки, договоритесь о семейной игре или оставьте записку с добрым пожеланием. Ребёнок тоже может придумать свой подарок январскому себе.",
@@ -1100,11 +1166,10 @@ const TASKS = [
   why:"Уют начинается с уважения к разным желаниям, а не с идеального сценария.",
   material:"Семейный мини-план на 31 декабря" },
 
-{ title:"Наш год в трёх кадрах", category:"dreams", answer:"photo",
+{ title:"Наш год в трёх кадрах", category:"dreams", answer:"triptych",
   task:"Выберите вместе три момента года: один радостный, один смешной и один, когда вы поддержали друг друга. Можно найти фотографии, нарисовать картинки или просто рассказать истории. Не нужно называть год прекрасным, если он был трудным: ценно то хорошее, что всё-таки случалось.",
   light:"Вспомните один момент.",
-  why:"У воспоминаний бывают разные оттенки; благодарность не требует отрицать сложности.",
-  material:"Шаблон коллажа из трёх кадров" },
+  why:"У воспоминаний бывают разные оттенки; благодарность не требует отрицать сложности." },
 
 { title:"Что оставим с собой", category:"dreams", answer:"choice",
   task:"Полистайте свои декабрьские фотографии и заметки или просто поговорите. Что вам хотелось бы повторить в следующем году? Может, домашнее кино, смешной завтрак, прогулку или семейный пароль. Выберите одну идею, которую приятно оставить с собой. Не нужно подсчитывать выполненные задания.",
@@ -1112,11 +1177,10 @@ const TASKS = [
   why:"Хорошие привычки растут из приятного опыта, а не из принуждения.",
   material:"Страница «Наше лучшее открытие декабря»" },
 
-{ title:"Пусть этот вечер будет нашим", category:"ritual", answer:"note",
+{ title:"Пусть этот вечер будет нашим", category:"ritual", answer:"finale",
   task:"Сегодня никаких новых дел. Всё важное для праздника вы уже сделали — или не сделали, и это тоже не беда. Перед Новым годом найдите пару минут и скажите друг другу одно доброе пожелание. Можно просто включить огоньки, посмотреть на украшенный дом и почувствовать: мы были вместе. С Новым годом!",
   light:"Посмотрите друг на друга и улыбнитесь — этого достаточно.",
-  why:"Праздник не оценивают по списку дел; самое ценное — близость и надежда.",
-  material:"Финальная открытка" }
+  why:"Праздник не оценивают по списку дел; самое ценное — близость и надежда." }
 ];
 
 /* Видео дня: ссылки Kinescope по порядку, с 1 по 31 декабря.
@@ -1184,6 +1248,14 @@ TASKS[17].materialUrl = "DE747226-DD2D-4C99-A61E-A56FCC0EE9CF.png";  // конв
 TASKS[17].materialBtn = "🖨 Открыть конверт";
 TASKS[17].materialSub = "Распечатайте, сложите конверт и положите в него рисунки";
 TASKS[18].gallery = ["A1E05041-762F-486D-982D-2665265F961F.png","950A991D-9355-497E-AD17-84C054350064.png","1EA8B718-1768-40A1-BEC2-63F8417BF382.png"];
+TASKS[22].frame = "BF7AF593-2E31-469C-B83D-50F4D9447C14.png";      // рамка-открытка: фото подставляется само
+TASKS[22].frameText = { add: "Сделать открытку из фото", hint: "Выберите фото — открытка соберётся сама", save: "⬇ Сохранить открытку", file: "otkrytka-bez-povoda.jpg", wait: "Собираем открытку… ✨" };
+TASKS[22].materialUrl = TASKS[22].frame; TASKS[22].materialBtn = "🖨 Пустая открытка"; TASKS[22].materialSub = "Добавьте фото ниже — открытка соберётся сама. Или распечатайте пустую";
+TASKS[23].materialUrl = "FF5C7E8F-0AE9-483D-ADFC-226E378103BB.png"; TASKS[23].materialBtn = "🖨 Открыть карточку";
+TASKS[26].materialUrl = "B94D7B87-46F4-4819-AD9F-B56C926697AA.png"; TASKS[26].materialBtn = "🖨 Открыть мини-открытку";
+TASKS[27].materialUrl = "4ACBBDE4-7592-474E-9E30-60B3D326AA66.png"; TASKS[27].materialBtn = "🖨 Открыть мини-план";
+TASKS[29].materialUrl = "96B5DDF7-449F-4E78-B901-83771D20EEB0.png"; TASKS[29].materialBtn = "🖨 Открыть страницу";
+[23,26,27,29].forEach(i => TASKS[i].materialSub = "Откройте, распечатайте и заполните от руки");
 TASKS[2].frame = "CB4FC09A-4E21-45A7-A1C1-710147502982.png";       // рамка: фото мамы подставляется в окошко рамки
 TASKS[2].materialUrl = TASKS[2].frame;
 TASKS[2].materialBtn = "🖨 Открыть пустую рамку";
@@ -1201,7 +1273,7 @@ const store = {
   get(){ try{ return JSON.parse(localStorage.getItem(CONFIG.storageKey)) || {}; }catch(e){ return {}; } },
   set(v){ try{ localStorage.setItem(CONFIG.storageKey, JSON.stringify(v)); }catch(e){} }
 };
-let state = store.get(); function normState(){ ["opened","status","notes","ms","lists","choice","tpl","fav"].forEach(k => state[k] ||= {}); state.missions ||= []; state.laughs ||= []; state.moment ||= {}; }
+let state = store.get(); function normState(){ ["opened","status","notes","ms","lists","choice","tpl","fav"].forEach(k => state[k] ||= {}); state.missions ||= []; state.laughs ||= []; state.moment ||= {}; state.wishes ||= []; }
 normState();
 const preview = CONFIG.openAll || location.hash === CONFIG.previewHash;
 
@@ -1300,6 +1372,8 @@ function showModal(n){
   if(t.light) html += `<div class="block b-light"><h4>Если сегодня мало сил</h4><p>${t.light}</p></div>`;
   if(t.why) html += `<div class="block b-why"><h4>Зачем это нужно</h4><p>${t.why}</p></div>`;
   if(t.table) html += `<div class="block b-bonus"><h4>Бонус дня · праздничный стол</h4><div id="tblBox"></div></div>`;
+  if(t.recipe) html += `<div class="block b-bonus"><h4>Бонус дня · рецепт «Зимняя фруктовая тарелка»</h4><div id="rcpBox"></div></div>`;
+  if(t.looks) html += `<div class="block b-bonus"><h4>Бонус дня · идеи образа из того, что уже есть</h4><div id="lookBox"></div></div>`;
   if(t.ideas) html += `<div class="block b-bonus"><h4>Бонус дня · барабан идей</h4><div id="drumBox"></div></div>`;
   if(t.bonus || t.bonusCards || t.bonusVideo){
     const bv = (t.bonusVideo || "").split("/").pop();
@@ -1325,6 +1399,8 @@ function showModal(n){
   renderAnswer(n, t);
   if(t.bonusCards) wireDeck(n);
   if(t.table) renderTable(n, t);
+  if(t.recipe) renderRecipe(n, t);
+  if(t.looks) renderLooks(n, t);
   if(t.ideas) renderDrum(n, t);
   if(t.gallery) document.querySelectorAll("#gal img").forEach(im => im.onclick = () => showImage(im.src, "primer-" + (+im.dataset.i + 1) + ".png"));
   updFoot();
@@ -1462,6 +1538,118 @@ function renderDrum(n, t){
   };
 }
 
+/* ---------- 22 день: рецепт по шагам ---------- */
+let rcpStep = 0;
+function renderRecipe(n, t){
+  const R = t.recipe, have = state.fav[n] || [], all = have.length >= R.ingredients.length, st = R.steps[rcpStep], last = rcpStep === R.steps.length - 1;
+  $("rcpBox").innerHTML = `
+    <div class="rcp-sec"><b>🍓 Что понадобится</b><span>${all ? "Всё есть! ✓" : `Отмечено ${have.length} из ${R.ingredients.length}`}</span></div>
+    <div class="chips">${R.ingredients.map((x, i) => `<button class="chip-o ing" data-i="${i}" aria-pressed="${have.includes(i)}">${x}</button>`).join("")}</div>
+    <p class="rcp-note">${R.note}</p>
+    <div class="rcp-sec"><b>⭐ Как приготовить</b><span>Шаг ${rcpStep + 1} из ${R.steps.length}</span></div>
+    <div class="step-card" id="stepCard"><span class="step-e">${st.e}</span><b>${rcpStep + 1}. ${st.t}</b><p>${st.d}</p></div>
+    <div class="step-dots">${R.steps.map((_, i) => `<i class="${i === rcpStep ? "on" : i < rcpStep ? "done" : ""}"></i>`).join("")}</div>
+    <div class="step-nav"><button class="pbtn" id="stPrev" ${rcpStep ? "" : "disabled"}>← Назад</button><button class="tpl-open" id="stNext">${last ? "Готово! 🎉" : "Дальше →"}</button></div>
+    <details class="safe"><summary>❤ Важно! Правила безопасности <span>${R.safety.length}</span></summary>
+      <ul>${R.safety.map(x => `<li><span>${x.e}</span>${x.t}</li>`).join("")}</ul></details>
+    <div class="q-card"><b>✨ Маленькое семейное задание</b><p>Пока вы украшаете тарелку, спросите друг друга:</p><p class="q-big">«${R.question}»</p><p>Пусть каждый поделится одним приятным воспоминанием. 📸 И сфотографируйте свой шедевр на память!</p></div>`;
+  document.querySelectorAll(".chip-o.ing").forEach(b => b.onclick = () => {
+    const arr = state.fav[n] ||= [], i = +b.dataset.i, at = arr.indexOf(i); at >= 0 ? arr.splice(at, 1) : arr.push(i); save();
+    const done = arr.length >= R.ingredients.length; renderRecipe(n, t);
+    if(at < 0) buzz(6); if(at < 0 && done){ toast("Всё есть — можно начинать! 🍊"); const r = $("rcpBox").getBoundingClientRect(); burst(r.left + r.width/2, r.top + 40, 24); } });
+  $("stPrev").onclick = () => { if(rcpStep){ rcpStep--; renderRecipe(n, t); } };
+  $("stNext").onclick = () => { if(!last){ rcpStep++; renderRecipe(n, t); buzz(6); $("stepCard").classList.add("in"); }
+    else { const r = $("stepCard").getBoundingClientRect(); burst(r.left + r.width/2, r.top + 30, 40); rain(60); toast("Приятного аппетита! 🍓"); } };
+}
+
+/* ---------- 25 день: идеи образа с фото ---------- */
+function renderLooks(n, t){
+  const fav = state.fav[n] || [];
+  $("lookBox").innerHTML = `<p class="kw-lead">Листайте и отмечайте, что попробуете сегодня 💛</p>
+    <div class="gal looks">${t.looks.map((x, i) => `<figure class="look"><img src="${x.img}" alt="${x.n}" data-i="${i}">
+      <figcaption><b>${x.n}</b><button class="kw-heart" data-i="${i}" aria-pressed="${fav.includes(i)}">${fav.includes(i) ? "♥ Пробуем!" : "♡ Хочу так"}</button></figcaption></figure>`).join("")}</div>`;
+  document.querySelectorAll(".look img").forEach(im => im.onclick = () => showImage(im.src, "obraz-" + (+im.dataset.i + 1) + ".png"));
+  document.querySelectorAll(".look .kw-heart").forEach(b => b.onclick = () => {
+    const arr = state.fav[n] ||= [], i = +b.dataset.i, at = arr.indexOf(i); at >= 0 ? arr.splice(at, 1) : arr.push(i); save();
+    const on = at < 0; b.setAttribute("aria-pressed", on); b.textContent = on ? "♥ Пробуем!" : "♡ Хочу так";
+    if(on){ const r = b.getBoundingClientRect(); burst(r.left + r.width/2, r.top, 14); buzz(10); } });
+}
+
+/* ---------- 26 день: небо желаний ---------- */
+const WISH_WHO = ["Мама","Папа","Ребёнок","Бабушка"];
+let wishWho = "Мама", wishOpen = -1;
+function renderWishes(n){
+  const W = state.wishes, cur = W[wishOpen];
+  const pos = i => { let a = (i*137.5) % 360, r = 22 + ((i*53) % 60); return { x: 50 + Math.cos(a*Math.PI/180)*r*0.8, y: 52 + Math.sin(a*Math.PI/180)*r*0.55 }; };
+  $("mAnswer").innerHTML = `<div class="answer">
+    <div class="ans-head"><span class="ic">🌙</span><div><b>Небо наших желаний</b><small>Видно только вам</small></div><span class="saved" id="savedTag">Сохранено ✓</span></div>
+    <div class="sky" id="sky">
+      ${Array.from({length: 26}, (_, i) => `<i class="dust" style="left:${(i*37)%100}%;top:${(i*61)%100}%;animation-delay:${(i%7)*.4}s"></i>`).join("")}
+      ${W.map((w, i) => { const p = pos(i); return `<button class="star${i === wishOpen ? " on" : ""}" data-i="${i}" style="left:${Math.max(6, Math.min(94, p.x))}%;top:${Math.max(10, Math.min(88, p.y))}%;animation-delay:${(i%5)*.6}s" aria-label="Желание ${i+1}">★</button>`; }).join("")}
+      <span class="sky-count">${W.length ? `Желаний на небе: ${W.length}` : "Небо ждёт первое желание ✨"}</span>
+    </div>
+    ${cur ? `<div class="wish-card"><button class="bub-del" id="wDel" aria-label="Удалить">×</button><span class="wc-who">${esc(cur.who)} мечтает:</span><p>${esc(cur.t)}</p>${cur.step ? `<span class="wc-step">👣 Первый шаг: ${esc(cur.step)}</span>` : ""}</div>` : W.length ? `<p class="gal-hint" style="margin:8px 0 0">Нажмите на звезду, чтобы прочитать желание</p>` : ""}
+    <div class="miss-form">
+      <div class="mf-who" style="margin-top:0">Чьё желание: ${WISH_WHO.map(w => `<button class="who ww" aria-pressed="${w === wishWho}">${w}</button>`).join("")}</div>
+      <textarea class="ta" id="wText" rows="2" placeholder="Чему научиться, куда сходить, с кем чаще встречаться…"></textarea>
+      <input class="li-in" id="wStep" style="margin-top:8px" placeholder="👣 Первый шаг — если захочется (необязательно)">
+      <button class="done-btn" id="wAdd" style="margin-top:12px">⭐ Зажечь звезду желания</button>
+    </div></div>`;
+  document.querySelectorAll(".ww").forEach(b => b.onclick = () => { wishWho = b.textContent; document.querySelectorAll(".ww").forEach(x => x.setAttribute("aria-pressed", x === b)); });
+  document.querySelectorAll(".star").forEach(b => b.onclick = () => { wishOpen = +b.dataset.i === wishOpen ? -1 : +b.dataset.i; renderWishes(n); buzz(6); });
+  if($("wDel")) $("wDel").onclick = () => { W.splice(wishOpen, 1); wishOpen = -1; save(); renderWishes(n); };
+  $("wAdd").onclick = () => { const t = $("wText").value.trim(); if(!t){ $("wText").focus(); toast("Напишите желание — и звезда загорится ✨"); return; }
+    W.push({ who: wishWho, t, step: $("wStep").value.trim() }); wishOpen = W.length - 1; save(); renderWishes(n);
+    const st = document.querySelector(`.star[data-i="${W.length-1}"]`); if(st){ st.classList.add("born"); const r = st.getBoundingClientRect(); burst(r.left + r.width/2, r.top + r.height/2, 30); }
+    buzz([15,40,20]); toast(pick(["Звезда зажглась ⭐","Пусть сбудется! ✨","На небе стало светлее 🌙"])); };
+}
+
+/* ---------- 29 день: год в трёх кадрах ---------- */
+const FRAMES3 = [ {e:"😊", t:"Радостный момент"}, {e:"😂", t:"Смешной момент"}, {e:"🤗", t:"Когда поддержали друг друга"} ];
+function renderTriptych(n){
+  const C = (state.moment[n] ||= {c:["","",""]}).c;
+  $("mAnswer").innerHTML = `<div class="answer">
+    <div class="ans-head"><span class="ic">🎞</span><div><b>Наш год в трёх кадрах</b><small>Фото, рисунок или просто история</small></div><span class="saved" id="savedTag">Сохранено ✓</span></div>
+    <div class="film">${FRAMES3.map((f, i) => { const ph = getPhoto(n + "-" + i); return `<div class="fr">
+      <label class="fr-pic">${ph ? `<img src="${ph}" alt="">` : `<span class="fr-e">${f.e}</span><span class="fr-add">+ фото</span>`}<input type="file" accept="image/*" hidden data-i="${i}"></label>
+      <span class="fr-cap" id="cap${i}">${esc(C[i]) || f.t}</span></div>`; }).join("")}</div>
+    ${FRAMES3.map((f, i) => `<label class="fld">${f.e} ${f.t}<textarea class="ta tri" data-i="${i}" rows="2" placeholder="Что это был за момент?">${esc(C[i])}</textarea>
+      ${getPhoto(n + "-" + i) ? `<button class="pbtn tri-del" data-i="${i}" style="margin-top:6px">Убрать фото из кадра</button>` : ""}</label>`).join("")}
+    <p class="gal-hint" style="margin-top:12px">Не нужно называть год прекрасным, если он был трудным — ценно то хорошее, что всё-таки случалось 🤍</p>
+  </div>`;
+  document.querySelectorAll(".film input").forEach(inp => inp.onchange = async e => { const f = e.target.files[0], i = +inp.dataset.i; if(!f) return;
+    try{ if(setPhoto(n + "-" + i, await compressImg(f))){ renderTriptych(n); flashSaved(); const fr = document.querySelectorAll(".film .fr")[i].getBoundingClientRect(); burst(fr.left + fr.width/2, fr.top + fr.height/2, 24); }
+      else toast("Не получилось сохранить фото: память браузера заполнена"); }catch(err){ toast("Не получилось открыть это фото"); } });
+  document.querySelectorAll(".ta.tri").forEach(ta => ta.oninput = () => { const i = +ta.dataset.i; C[i] = ta.value; $("cap" + i).textContent = ta.value.trim() || FRAMES3[i].t; save(); });
+  document.querySelectorAll(".tri-del").forEach(b => b.onclick = e => { e.preventDefault(); setPhoto(n + "-" + b.dataset.i, null); renderTriptych(n); });
+}
+
+/* ---------- 31 день: новогодняя открытка-итог ---------- */
+function renderFinale(n){
+  const F = state.moment[n] ||= {fam:"", wish:""};
+  const lit = Object.keys(state.status).filter(isLit).length, opened = Object.keys(state.opened).length;
+  const stats = [ ["🎄", lit, plural(lit,"огонёк","огонька","огоньков")], ["💝", state.missions.length, plural(state.missions.length,"добрая миссия","добрые миссии","добрых миссий")],
+                  ["😂", state.laughs.length, plural(state.laughs.length,"смешная история","смешные истории","смешных историй")], ["⭐", state.wishes.length, plural(state.wishes.length,"желание","желания","желаний")] ];
+  const year = +CONFIG.startDate.slice(0,4) + 1;
+  $("mAnswer").innerHTML = `<div class="answer">
+    <div class="ans-head"><span class="ic">🎆</span><div><b>Наша новогодняя открытка</b><small>Весь ваш декабрь — в одной открытке</small></div><span class="saved" id="savedTag">Сохранено ✓</span></div>
+    <div class="ny-card" id="nyCard">
+      ${Array.from({length: 18}, (_, i) => `<i class="spark" style="left:${(i*29)%100}%;top:${(i*47)%100}%;animation-delay:${(i%6)*.35}s"></i>`).join("")}
+      <span class="ny-year">${year}</span>
+      <b class="ny-title">С Новым годом${F.fam.trim() ? ",<br>" + esc(F.fam.trim()) : ""}!</b>
+      <p class="ny-wish" id="nyWish">${esc(F.wish.trim()) || "Пусть в новом году будет много тёплых моментов вместе"}</p>
+      <div class="ny-stats">${stats.map(x => `<div><span>${x[0]}</span><b>${x[1]}</b><small>${x[2]}</small></div>`).join("")}</div>
+      <span class="ny-foot">Наш уютный декабрь · ${opened} ${plural(opened,"окошко","окошка","окошек")} открыто</span>
+    </div>
+    <button class="done-btn" id="salut" style="margin:4px 0 6px">🎆 Салют!</button>
+    <label class="fld">Как подписать открытку?<input class="li-in" id="nyFam" style="margin-top:6px" placeholder="Например: семья Ивановых или Маша и мама" value="${esc(F.fam)}"></label>
+    <label class="fld">Ваше пожелание друг другу<textarea class="ta" id="nyW" rows="2" placeholder="Пусть в новом году…">${esc(F.wish)}</textarea></label>
+  </div>`;
+  $("nyFam").oninput = e => { F.fam = e.target.value; save(); document.querySelector(".ny-title").innerHTML = `С Новым годом${F.fam.trim() ? ",<br>" + esc(F.fam.trim()) : ""}!`; };
+  $("nyW").oninput = e => { F.wish = e.target.value; save(); $("nyWish").textContent = F.wish.trim() || "Пусть в новом году будет много тёплых моментов вместе"; };
+  $("salut").onclick = () => { const r = $("nyCard").getBoundingClientRect(); for(let k = 0; k < 4; k++) setTimeout(() => burst(r.left + r.width*(.2 + .2*k), r.top + r.height*(.25 + .15*(k%2)), 40), k*260); rain(120); buzz([20,60,20,60,40]); };
+}
+
 /* ---------- 16 день: открытка «Наш момент года» ---------- */
 const THANKS = ["смех","помощь","терпение","компанию","объятия","идеи"];
 function renderMoment(n){
@@ -1544,6 +1732,9 @@ function renderAnswer(n, t){
   if(type === "collection"){ renderCollection(n); return; }
   if(type === "moment"){ renderMoment(n); return; }
   if(type === "laughs"){ renderLaughs(n); return; }
+  if(type === "wishes"){ renderWishes(n); return; }
+  if(type === "triptych"){ renderTriptych(n); return; }
+  if(type === "finale"){ renderFinale(n); return; }
   let h = `<div class="answer"><div class="ans-head"><span class="ic">${a.ic}</span><div><b>${a.t}</b><small>Видно только вам</small></div><span class="saved" id="savedTag">Сохранено ✓</span></div>`;
   if(type === "list" || type === "check"){
     h += `<ul class="lst" id="lst"></ul><div class="li-add"><input id="liNew" type="text" placeholder="${a.ph}" enterkeyhint="enter"><button id="liAdd" aria-label="Добавить">+</button></div>`;
@@ -1586,21 +1777,22 @@ function renderAnswer(n, t){
 
 function drawPhoto(n){
   const box = $("photoBox"), ph = getPhoto(n), frame = TASKS[n-1].frame;
+  const FT = Object.assign({ add: "Вставить фото в рамку", hint: "Выберите фото — рамка подставится автоматически", save: "⬇ Сохранить фото в рамке", file: "nash-novogodniy-vaib.jpg", wait: "Вставляем фото в рамку… ✨" }, TASKS[n-1].frameText || {});
   if(ph){
     box.innerHTML = `<div class="photo-prev"><img src="${ph}" alt="Ваше фото"${frame ? ' style="max-height:none;object-fit:contain"' : ""}>
-      ${frame ? `<button class="tpl-open" id="phDl" style="width:100%;margin-top:10px">⬇ Сохранить фото в рамке</button>` : ""}
+      ${frame ? `<button class="tpl-open" id="phDl" style="width:100%;margin-top:10px">${FT.save}</button>` : ""}
       <div class="row"><label class="pbtn">Заменить фото<input type="file" accept="image/*" hidden id="phIn"></label><button class="pbtn" id="phDel">Удалить</button></div></div>`;
     $("phDel").onclick = () => { setPhoto(n, null); drawPhoto(n); };
-    if(frame) $("phDl").onclick = () => showImage(ph, "nash-novogodniy-vaib.jpg");
+    if(frame) $("phDl").onclick = () => showImage(ph, FT.file);
   } else {
-    box.innerHTML = `<label class="photo-drop"><span class="big">${frame ? "🖼" : "📷"}</span><b>${frame ? "Вставить фото в рамку" : "Добавить фото"}</b>${frame ? "Выберите фото — рамка подставится автоматически" : "Сфотографируйте или выберите из галереи"}<input type="file" accept="image/*" hidden id="phIn"></label>`;
+    box.innerHTML = `<label class="photo-drop"><span class="big">${frame ? "🖼" : "📷"}</span><b>${frame ? FT.add : "Добавить фото"}</b>${frame ? FT.hint : "Сфотографируйте или выберите из галереи"}<input type="file" accept="image/*" hidden id="phIn"></label>`;
   }
   $("phIn").onchange = async e => {
     const f = e.target.files[0]; if(!f) return;
     try{
       let data;
       if(frame){
-        toast("Вставляем фото в рамку… ✨");
+        toast(FT.wait);
         try{ data = await framePhoto(f, frame); }
         catch(err){ toast("Не получилось вставить в рамку — сохранили фото без неё"); data = await compressImg(f); }
       } else data = await compressImg(f);
@@ -1698,7 +1890,7 @@ function closeModal(toTree){
   if(!current) return;
   $("overlay").classList.remove("show"); document.body.style.overflow = ""; current = null;
   $("mBody").innerHTML = ""; // останавливает видео
-  missEdit = -1; drumShow = -1;
+  missEdit = -1; drumShow = -1; rcpStep = 0;
   if(toTree === true){ $("tree").scrollIntoView({behavior: RM ? "auto" : "smooth", block:"center"}); setTimeout(render, RM ? 0 : 600); }
   else render();
 }
@@ -1834,7 +2026,7 @@ $("resetBtn").onclick = () => {
   const btn = $("resetBtn");
   if(!resetArmed){ resetArmed = true; btn.textContent = "Точно удалить все отметки и заметки? Нажмите ещё раз";
     setTimeout(()=>{ resetArmed=false; btn.textContent="Сбросить мои отметки и заметки"; },3500); return; }
-  state = {}; normState(); store.set(state); for(let i=1;i<=CONFIG.days;i++){ setPhoto(i, null); setTplBg(i, null); } prevLit = null; resetArmed=false; btn.textContent="Сбросить мои отметки и заметки"; render(); toast("Готово, начинаем с чистого листа");
+  state = {}; normState(); store.set(state); for(let i=1;i<=CONFIG.days;i++){ setPhoto(i, null); setTplBg(i, null); [0,1,2].forEach(j => setPhoto(i + "-" + j, null)); } prevLit = null; resetArmed=false; btn.textContent="Сбросить мои отметки и заметки"; render(); toast("Готово, начинаем с чистого листа");
 };
 window.addEventListener("hashchange", () => location.reload());
 
