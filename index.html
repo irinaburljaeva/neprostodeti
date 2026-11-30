@@ -266,6 +266,75 @@
   .mf-who{display:flex;align-items:center;flex-wrap:wrap;gap:6px;font-size:13px;color:var(--muted);margin:12px 0}
   .who{border:1.5px solid var(--line);background:#fff;border-radius:99px;padding:6px 12px;font:inherit;font-size:13px;cursor:pointer;color:var(--ink)}
   .who[aria-pressed=true]{background:var(--terracotta);border-color:var(--terracotta);color:#fff}
+  .tpl-area{resize:none;overflow:hidden;line-height:1.15;padding:.4cqw .6cqw}
+  .tpl-ph{position:absolute;display:flex;align-items:center;justify-content:center;cursor:pointer;border-radius:8px;border:2px dashed rgba(200,102,75,.55);background:rgba(255,253,249,.35)}
+  .tpl-ph span{background:var(--terracotta);color:#fff;font-weight:700;font-size:13px;border-radius:12px;padding:9px 13px;text-align:center;line-height:1.3;box-shadow:0 4px 12px rgba(0,0,0,.15)}
+  .tpl-ph.has{border:none;background:transparent;align-items:flex-end;padding-bottom:10px}
+  .tpl-ph.has span{background:rgba(43,58,51,.75);font-size:12px;padding:6px 10px}
+  /* 19 день: галерея */
+  .gal-block{background:#F7F2EA}
+  .gal{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -16px;padding:4px 16px 6px;scrollbar-width:none}
+  .gal::-webkit-scrollbar{display:none}
+  .gal img{flex:0 0 78%;scroll-snap-align:center;border-radius:14px;box-shadow:0 6px 16px rgba(0,0,0,.12);cursor:zoom-in;aspect-ratio:1;object-fit:cover;background:#EDE5D8}
+  .gal-hint{font-size:12px;color:var(--muted);text-align:center;margin-top:6px}
+  /* 12 день: праздничный стол */
+  .tbl-scene{position:relative;height:120px;border-radius:16px;background:linear-gradient(#FFF8EE,#FBEEDC);overflow:hidden;margin-bottom:12px;transition:box-shadow .4s}
+  .tbl-scene.ready{box-shadow:0 0 0 3px var(--mustard),0 0 26px rgba(224,177,92,.6)}
+  .tbl-wood{position:absolute;left:0;right:0;bottom:0;height:34px;background:repeating-linear-gradient(90deg,#B98556 0 46px,#AD7A4C 46px 50px);border-top:4px solid #C99766}
+  .tbl-items-on{position:absolute;left:0;right:0;bottom:30px;display:flex;justify-content:center;align-items:flex-end;gap:14px;font-size:44px;line-height:1}
+  .tbl-put{animation:drop .55s cubic-bezier(.2,1.5,.4,1)}
+  @keyframes drop{from{transform:translateY(-70px) scale(.6);opacity:0}}
+  .tbl-empty{font-size:13.5px;color:var(--muted);padding-bottom:26px}
+  .tbl-pick{display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:8px}
+  .tbl-btn{display:flex;flex-direction:column;align-items:center;gap:4px;border:1.5px solid var(--line);background:#fff;border-radius:14px;padding:10px 6px;font:inherit;font-size:12.5px;cursor:pointer;color:var(--ink);line-height:1.2}
+  .tbl-btn span{font-size:28px}
+  .tbl-btn[aria-pressed=true]{border-color:var(--terracotta);background:#FFF3EE;box-shadow:0 0 0 2px rgba(200,102,75,.25)}
+  .tbl-count{text-align:center;font-weight:700;color:var(--terracotta);margin-top:10px;font-size:14.5px}
+  /* 20 день: барабан идей */
+  .slot{background:#fff;border-radius:18px;padding:18px 16px;text-align:center;box-shadow:inset 0 0 0 2px #E9E0D3;min-height:150px;display:flex;flex-direction:column;align-items:center;justify-content:center}
+  .slot.flip{animation:flipin .14s ease}
+  @keyframes flipin{from{transform:translateY(-10px);opacity:.3}}
+  .slot-e{font-size:44px;line-height:1.1}
+  .slot-n{font-family:'Lora',serif;font-size:20px;color:var(--pine);margin:6px 0 4px}
+  .slot-d{font-size:13.5px;color:var(--muted);max-width:340px}
+  .slot-btns{display:flex;gap:8px;margin:12px 0 14px}
+  .slot-btns .tpl-open{flex:1}
+  .slot-take{flex:1;border:none;border-radius:12px;padding:10px 14px;font:inherit;font-weight:700;font-size:14px;cursor:pointer;background:var(--pine);color:#fff}
+  .slot-take[aria-pressed=true]{background:#E4EDE3;color:var(--pine)}
+  .idea-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(98px,1fr));gap:7px}
+  .idea-t{display:flex;flex-direction:column;align-items:center;gap:3px;border:1.5px solid var(--line);background:#fff;border-radius:12px;padding:9px 4px;font:inherit;font-size:12px;cursor:pointer;color:var(--ink);line-height:1.15}
+  .idea-t span{font-size:22px}
+  .idea-t.cur{border-color:var(--pine)}
+  .idea-t[aria-pressed=true]{background:var(--pine);border-color:var(--pine);color:#fff}
+  /* 16 день: открытка-полароид */
+  .pol{background:#fff;border-radius:6px;padding:12px 12px 16px;box-shadow:0 10px 26px rgba(47,74,63,.16);transform:rotate(-1.2deg);margin:6px 6px 18px;position:relative}
+  .pol::before,.pol::after{content:"";position:absolute;top:-10px;width:70px;height:22px;background:rgba(224,177,92,.55);transform:rotate(-8deg)}
+  .pol::before{left:20px}.pol::after{right:20px;transform:rotate(8deg)}
+  .pol-photo{display:block;aspect-ratio:4/3;background:#F4EEE5;border-radius:3px;overflow:hidden;cursor:pointer;margin-bottom:12px}
+  .pol-photo img{width:100%;height:100%;object-fit:cover;display:block}
+  .pol-add{display:flex;height:100%;align-items:center;justify-content:center;text-align:center;color:var(--muted);font-size:14px;line-height:1.6}
+  .pol p{font-family:'Caveat',cursive;font-weight:600;font-size:22px;line-height:1.2;color:#24365C;margin:0 4px 6px}
+  .pol .pol-t{color:var(--terracotta)}
+  .pol-date{display:block;text-align:right;font-size:11.5px;color:var(--muted);letter-spacing:.05em;margin:6px 4px 0}
+  .fld{display:block;font-size:13.5px;font-weight:600;color:var(--ink);margin-top:12px}
+  .fld .ta{margin-top:6px;font-weight:400}
+  .li-in{width:100%;border:none;background:#FAF7F2;border-radius:12px;padding:12px 13px;font:inherit;font-size:15px;font-weight:400;outline:none;color:var(--ink)}
+  /* 17 день: стена смеха */
+  .meter{background:#FFF7E6;border-radius:14px;padding:12px 14px;margin-bottom:14px}
+  .meter-top{display:flex;justify-content:space-between;align-items:center;font-size:13.5px;margin-bottom:8px}
+  .meter-top span{font-weight:700;color:#8A5A12}
+  .meter-bar{height:10px;border-radius:99px;background:#F1E4C8;overflow:hidden}
+  .meter-bar i{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,#FFC20E,#F0866A,#E6559A);transition:width .6s cubic-bezier(.2,1.3,.4,1)}
+  .wall{display:flex;flex-direction:column;gap:12px}
+  .bub{position:relative;border-radius:18px 18px 18px 4px;padding:12px 14px 10px;transform:rotate(var(--r));box-shadow:0 4px 12px rgba(47,74,63,.10)}
+  .bub.pop{animation:mcpop .7s cubic-bezier(.2,1.6,.4,1)}
+  .bub-e{font-size:28px;line-height:1}
+  .bub p{font-family:'Caveat',cursive;font-weight:600;font-size:21px;line-height:1.2;color:#24365C;margin:4px 0 8px}
+  .bub-foot{display:flex;justify-content:space-between;align-items:center;font-size:12.5px;color:rgba(43,58,51,.6)}
+  .bub-ha{border:none;background:rgba(255,255,255,.75);border-radius:99px;padding:6px 12px;font:inherit;font-weight:700;font-size:13px;cursor:pointer;color:var(--ink)}
+  .bub-ha:active{transform:scale(.92)}
+  .bub-del{position:absolute;top:6px;right:8px;border:none;background:none;color:rgba(43,58,51,.35);font-size:20px;cursor:pointer;line-height:1}
+  .who.emo{font-size:18px;padding:3px 9px}
   .tpl-hint{text-align:center;font-size:13px;color:var(--muted);margin:14px auto 0;max-width:420px}
   .tpl-foot{display:flex;gap:8px;padding:12px 14px calc(12px + env(safe-area-inset-bottom));background:var(--paper);border-top:1px solid var(--line)}
   .tpl-foot button{flex:1;border:none;border-radius:14px;padding:14px 10px;font:inherit;font-weight:700;font-size:14.5px;cursor:pointer}
@@ -791,6 +860,32 @@ const TEMPLATES = {
       // когда отдыхаем
       [451,747,1419]
     ]
+  },
+  day11: {   // записки для квеста — 4 карточки
+    src: "A6B7B1EE-83AA-4A0C-AB29-E3C079F404D2.png", w: 1536, h: 1024, fs: .028, save: "kvest-zapiski.jpg",
+    fields: [ {t:"area",x:385,y:80,w:320,h:350}, {t:"area",x:830,y:80,w:310,h:360}, {t:"area",x:345,y:565,w:360,h:225}, {t:"area",x:830,y:565,w:310,h:370} ]
+  },
+  day13: {   // «Список подарков»: 8 строк × (кому / покупное / без покупки)
+    src: "14164A3E-299E-4AE7-9496-37F3B20D2A4B.png", w: 1054, h: 1492, fs: .03, save: "spisok-podarkov.jpg",
+    fields: [
+      {t:"area",x:43,y:526,w:236,h:67},{t:"area",x:295,y:526,w:352,h:67},{t:"area",x:663,y:526,w:351,h:67},
+      {t:"area",x:43,y:605,w:236,h:64},{t:"area",x:295,y:605,w:352,h:64},{t:"area",x:663,y:605,w:351,h:64},
+      {t:"area",x:43,y:681,w:236,h:63},{t:"area",x:295,y:681,w:352,h:63},{t:"area",x:663,y:681,w:351,h:63},
+      {t:"area",x:43,y:756,w:236,h:64},{t:"area",x:295,y:756,w:352,h:64},{t:"area",x:663,y:756,w:351,h:64},
+      {t:"area",x:43,y:832,w:236,h:64},{t:"area",x:295,y:832,w:352,h:64},{t:"area",x:663,y:832,w:351,h:64},
+      {t:"area",x:43,y:908,w:236,h:64},{t:"area",x:295,y:908,w:352,h:64},{t:"area",x:663,y:908,w:351,h:64},
+      {t:"area",x:43,y:984,w:236,h:64},{t:"area",x:295,y:984,w:352,h:64},{t:"area",x:663,y:984,w:351,h:64},
+      {t:"area",x:43,y:1060,w:236,h:65},{t:"area",x:295,y:1060,w:352,h:65},{t:"area",x:663,y:1060,w:351,h:65}
+    ]
+  },
+  day14: {   // «Я могу сделать…»
+    src: "6174A80E-F001-453D-94D1-89F6AF45C9D2.png", w: 1254, h: 1254, fs: .04, save: "ya-mogu-sdelat.jpg",
+    fields: [ {t:"area",x:110,y:395,w:1040,h:300} ]
+  },
+  day15: {   // открытка: слева фото или рисунок, справа строки
+    src: "0BB8DA92-7328-4591-9B80-6EF124BBC98F.png", w: 1199, h: 1312, fs: .034, lh: 54, save: "otkrytka-s-istoriey.jpg",
+    fields: [ {t:"photo",x:70,y:190,w:690,h:920},
+      [826,1134,310],[826,1134,368],[826,1134,427],[826,1134,485],[826,1134,544],[826,1134,604],[826,1134,664],[826,1134,723],[826,1134,784],[826,1134,842],[826,1134,901],[826,1134,960] ]
   }
 };
 const TICK_SVG = `<svg viewBox="0 0 100 100"><path d="M14 52 L40 80 L92 12" fill="none" stroke="#24365C" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
@@ -877,7 +972,7 @@ const TASKS = [
   task:"Сегодня выходной — можно добавить к обычному завтраку три новогодние детали. Положите на стол мандарин, сделайте тост в форме звёздочки (или просто нарисуйте звезду на тарелке) и украсьте салфетки маленькими бумажными снежинками. Пусть каждый добавит свою идею. Завтрак не должен быть сложным, чтобы стать праздничным.",
   light:"Положите на стол один мандарин как «символ декабря».",
   why:"Семейные традиции держатся на повторяемых, доступных деталях, а не на идеальной сервировке.",
-  bonus:`<p>Праздничные детали на выбор:</p><ul><li>мандарин</li><li>что-то в форме звёздочки</li><li>веточки ели на столе</li><li>праздничные салфетки</li><li>новогодняя свеча</li></ul>` },
+  table: { goal: 3, items: [ {e:"🍊", n:"Мандарин"}, {e:"⭐", n:"Звёздочка"}, {e:"🌲", n:"Веточки ели"}, {e:"🎀", n:"Праздничные салфетки"}, {e:"🕯", n:"Новогодняя свеча"} ] } },
 
 { title:"Выбираем подарки с удовольствием", category:"kind", answer:"list",
   task:"Составьте вместе список людей, которым хочется сделать подарок или приятный знак внимания. Напротив каждого придумайте две идеи: что-то покупное в рамках бюджета и что-то без покупки — рисунок, открытку, совместную прогулку, помощь. Пусть ребёнок поучаствует в выборе и услышит, что подарок — это внимание, а не соревнование в цене.",
@@ -897,17 +992,15 @@ const TASKS = [
   why:"Не обязательно быть творческими или талантливыми: ценность в вашей собственной истории.",
   material:"Шаблон открытки с местом для рисунка" },
 
-{ title:"Спасибо за наш момент", category:"words", answer:"note",
+{ title:"Спасибо за наш момент", category:"words", answer:"moment",
   task:"Вспомните с ребёнком один хороший момент уходящего года, который случился у вас вместе. Спросите: «Помнишь, как мы…?» Расскажите, за что вы ему благодарны в этой истории: за смех, помощь, терпение или компанию. Если захочет, ребёнок тоже может выбрать своё воспоминание и сказать спасибо кому-то в семье.",
   light:"Назовите один момент и улыбнитесь воспоминанию.",
-  why:"Благодарность становится понятнее ребёнку, когда связана с конкретной общей историей.",
-  material:"Шаблон «Наш момент года»" },
+  why:"Благодарность становится понятнее ребёнку, когда связана с конкретной общей историей." },
 
-{ title:"Самая смешная минута года", category:"words", answer:"note",
+{ title:"Самая смешная минута года", category:"words", answer:"laughs",
   task:"Вечером устройте маленький семейный конкурс воспоминаний: кто вспомнит самую смешную фразу, нелепый случай или неожиданное приключение уходящего года? Победителей не выбираем — просто смеёмся. Если хочется, запишите одну историю в семейный альбом.",
   light:"Вспомните один смешной момент.",
-  why:"Общий юмор и истории помогают семье чувствовать себя командой.",
-  material:"Карточка «Наш семейный смех»" },
+  why:"Общий юмор и истории помогают семье чувствовать себя командой." },
 
 { title:"Оставляем лишнее в прошлом", category:"dreams", answer:"private",
   task:"Нарисуйте на бумажке то, чего хотелось бы поменьше в новом году: спешки, бесконечных «надо», ссор из-за мелочей. Ребёнок может изобразить своё, а может не участвовать. Сложите рисунки в конверт «Оставляем в старом году» или просто уберите его. Ничего не нужно рассказывать вслух.",
@@ -925,22 +1018,22 @@ const TASKS = [
   light:"Попробуйте один новый вкус или трек.",
   why:"Новые впечатления не обязаны быть большими, чтобы оживлять привычный день.",
   material:"Шаблон «Наши идеи для новизны» — впишите свои варианты",
-  bonus:`<p>15 маленьких идей:</p><ol>
-    <li><b>Новый рецепт</b> — приготовить блюдо, которое никогда раньше не готовили.</li>
-    <li><b>Новая настольная игра</b> — устроить вечер семейных игр.</li>
-    <li><b>Новый фильм</b> — посмотреть то, что давно откладывали, или выбрать фильм случайным образом.</li>
-    <li><b>Новый маршрут</b> — прогуляться или проехать по незнакомым красивым местам города.</li>
-    <li><b>Новый напиток</b> — приготовить необычный чай, какао или безалкогольный коктейль.</li>
-    <li><b>Новая традиция</b> — придумать собственный семейный предновогодний ритуал.</li>
-    <li><b>Новый аромат</b> — выбрать запах декабря: свечу, диффузор или эфирное масло.</li>
-    <li><b>Новое творчество</b> — попробовать рисование, лепку, создание украшений или декупаж.</li>
-    <li><b>Новая музыка</b> — послушать незнакомого исполнителя или жанр.</li>
-    <li><b>Новое место</b> — посетить кафе, музей, выставку или магазин, где ещё не были.</li>
-    <li><b>Новый десерт</b> — приготовить или попробовать необычное лакомство.</li>
-    <li><b>Новая книга</b> — начать читать произведение непривычного жанра.</li>
-    <li><b>Новый образ</b> — попробовать другую причёску или необычное сочетание одежды.</li>
-    <li><b>Новый опыт</b> — освоить маленький навык: от каллиграфии до приготовления шоколадных конфет.</li>
-    <li><b>Новый формат вечера</b> — устроить тематический ужин: итальянский, французский, вечер 90-х или домашний ресторан.</li></ol>` },
+  ideas: [
+    {e:"🍲", n:"Новый рецепт", d:"приготовить блюдо, которое никогда раньше не готовили"},
+    {e:"🎲", n:"Настольная игра", d:"устроить вечер семейных игр"},
+    {e:"🎬", n:"Новый фильм", d:"посмотреть то, что давно откладывали, или выбрать фильм случайным образом"},
+    {e:"🗺", n:"Новый маршрут", d:"прогуляться или проехать по незнакомым красивым местам города"},
+    {e:"🍵", n:"Новый напиток", d:"приготовить необычный чай, какао или безалкогольный коктейль"},
+    {e:"✨", n:"Новая традиция", d:"придумать собственный семейный предновогодний ритуал"},
+    {e:"🕯", n:"Новый аромат", d:"выбрать запах декабря: свечу, диффузор или эфирное масло"},
+    {e:"🎨", n:"Творчество", d:"попробовать рисование, лепку, создание украшений или декупаж"},
+    {e:"🎵", n:"Новая музыка", d:"послушать незнакомого исполнителя или жанр"},
+    {e:"🏛", n:"Новое место", d:"посетить кафе, музей, выставку или магазин, где ещё не были"},
+    {e:"🧁", n:"Новый десерт", d:"приготовить или попробовать необычное лакомство"},
+    {e:"📚", n:"Новая книга", d:"начать читать произведение непривычного жанра"},
+    {e:"💇", n:"Новый образ", d:"попробовать другую причёску или необычное сочетание одежды"},
+    {e:"✍️", n:"Новый навык", d:"освоить маленький навык: от каллиграфии до приготовления шоколадных конфет"},
+    {e:"🍝", n:"Тематический ужин", d:"устроить тематический ужин: итальянский, французский, вечер 90-х или домашний ресторан"} ] },
 
 { title:"Миримся по-настоящему", category:"words", answer:"private",
   task:"Вспомните с ребёнком: иногда взрослые тоже говорят резко или бывают несправедливы. Если есть небольшая реальная ситуация, за которую вы хотите извиниться, скажите просто: «Я вчера повысила голос. Мне жаль. Я постараюсь говорить иначе». Не требуйте прощения или встречного «извини». Если такого случая нет, поиграйте в сценку с игрушками и придумайте хорошие слова примирения.",
@@ -1082,6 +1175,15 @@ const MISSIONS = {
   who: ["Ребёнок","Мама","Вместе"],
   icons: ["💝","🌟","🤗","🕊","🍪","🎈","🧤","☀️","🌷","🎁","✉️","🫶"]
 };
+TASKS[10].template = "day11";
+TASKS[12].template = "day13";
+TASKS[13].template = "day14";
+TASKS[14].template = "day15";
+TASKS[11].image = "D3B80476-6B5B-45C3-947B-FB613C976426.png";       // картинка к праздничному завтраку
+TASKS[17].materialUrl = "DE747226-DD2D-4C99-A61E-A56FCC0EE9CF.png";  // конверт для печати
+TASKS[17].materialBtn = "🖨 Открыть конверт";
+TASKS[17].materialSub = "Распечатайте, сложите конверт и положите в него рисунки";
+TASKS[18].gallery = ["A1E05041-762F-486D-982D-2665265F961F.png","950A991D-9355-497E-AD17-84C054350064.png","1EA8B718-1768-40A1-BEC2-63F8417BF382.png"];
 TASKS[2].frame = "CB4FC09A-4E21-45A7-A1C1-710147502982.png";       // рамка: фото мамы подставляется в окошко рамки
 TASKS[2].materialUrl = TASKS[2].frame;
 TASKS[2].materialBtn = "🖨 Открыть пустую рамку";
@@ -1099,7 +1201,7 @@ const store = {
   get(){ try{ return JSON.parse(localStorage.getItem(CONFIG.storageKey)) || {}; }catch(e){ return {}; } },
   set(v){ try{ localStorage.setItem(CONFIG.storageKey, JSON.stringify(v)); }catch(e){} }
 };
-let state = store.get(); function normState(){ ["opened","status","notes","ms","lists","choice","tpl","fav"].forEach(k => state[k] ||= {}); state.missions ||= []; }
+let state = store.get(); function normState(){ ["opened","status","notes","ms","lists","choice","tpl","fav"].forEach(k => state[k] ||= {}); state.missions ||= []; state.laughs ||= []; state.moment ||= {}; }
 normState();
 const preview = CONFIG.openAll || location.hash === CONFIG.previewHash;
 
@@ -1194,8 +1296,11 @@ function showModal(n){
   let html = vid ? `<div class="video"><iframe src="https://kinescope.io/embed/${vid}" title="Видео дня ${n}" allow="autoplay; fullscreen; picture-in-picture; encrypted-media; gyroscope; accelerometer; clipboard-write; screen-wake-lock" allowfullscreen></iframe></div>` : "";
   html += `<div class="block b-task"><h4>Задание</h4><p>${t.task || '<span style="color:#6E7B73;font-style:italic">Текст задания появится здесь.</span>'}</p></div>`;
   if(t.image){ const el = document.getElementById(t.image); html += `<img class="day-img" src="${el ? el.src : t.image}" alt="${t.title}">`; }
+  if(t.gallery) html += `<div class="block gal-block"><h4>Идеи для вдохновения</h4><div class="gal" id="gal">${t.gallery.map((g, i) => `<img src="${g}" alt="Пример ${i+1}" data-i="${i}">`).join("")}</div><p class="gal-hint">Листайте → · нажмите, чтобы открыть крупно</p></div>`;
   if(t.light) html += `<div class="block b-light"><h4>Если сегодня мало сил</h4><p>${t.light}</p></div>`;
   if(t.why) html += `<div class="block b-why"><h4>Зачем это нужно</h4><p>${t.why}</p></div>`;
+  if(t.table) html += `<div class="block b-bonus"><h4>Бонус дня · праздничный стол</h4><div id="tblBox"></div></div>`;
+  if(t.ideas) html += `<div class="block b-bonus"><h4>Бонус дня · барабан идей</h4><div id="drumBox"></div></div>`;
   if(t.bonus || t.bonusCards || t.bonusVideo){
     const bv = (t.bonusVideo || "").split("/").pop();
     html += `<div class="block b-bonus"><h4>Бонус дня</h4>
@@ -1204,7 +1309,7 @@ function showModal(n){
   }
   if(t.template){
     const T = TEMPLATES[t.template], filled = Object.values(state.tpl[n] || {}).filter(v => v && v.trim()).length;
-    html += `<div class="block b-tpl"><img src="${tplSrc(T)}" alt=""><div><b>${t.material || "Карточка"}</b>
+    html += `<div class="block b-tpl"><img src="${tplBase(n, T)}" alt=""><div><b>${t.material || "Карточка"}</b>
       <span class="sub">${filled ? `Уже заполнено: ${filled} ${plural(filled,"поле","поля","полей")}` : "Заполните прямо здесь — или распечатайте и впишите от руки"}</span>
       <button class="tpl-open" id="tplOpen">✍️ ${filled ? "Дописать" : "Заполнить здесь"}</button>
       <button class="tpl-print" id="tplBlank">🖨 Пустая для печати</button></div></div>`;
@@ -1219,6 +1324,9 @@ function showModal(n){
   if($("matOpen")) $("matOpen").onclick = () => showImage(t.materialUrl, t.materialUrl.split("/").pop());
   renderAnswer(n, t);
   if(t.bonusCards) wireDeck(n);
+  if(t.table) renderTable(n, t);
+  if(t.ideas) renderDrum(n, t);
+  if(t.gallery) document.querySelectorAll("#gal img").forEach(im => im.onclick = () => showImage(im.src, "primer-" + (+im.dataset.i + 1) + ".png"));
   updFoot();
   $("overlay").classList.add("show"); document.body.style.overflow = "hidden";
   document.querySelector(".modal").scrollTop = 0;
@@ -1311,6 +1419,118 @@ function renderCollection(n){
 }
 const esc = x => String(x).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 
+/* ---------- 12 день: праздничный стол ---------- */
+function renderTable(n, t){
+  const T = t.table, on = state.fav[n] || [], k = on.length;
+  $("tblBox").innerHTML = `<p class="kw-lead">Выберите ${T.goal} детали — и обычный завтрак станет праздничным ✨</p>
+    <div class="tbl-scene${k >= T.goal ? " ready" : ""}"><div class="tbl-items-on">${on.map(i => `<span class="tbl-put">${T.items[i].e}</span>`).join("") || '<span class="tbl-empty">Стол пока пустой…</span>'}</div><div class="tbl-wood"></div></div>
+    <div class="tbl-pick">${T.items.map((it, i) => `<button class="tbl-btn" data-i="${i}" aria-pressed="${on.includes(i)}"><span>${it.e}</span>${it.n}</button>`).join("")}</div>
+    <p class="tbl-count">${k >= T.goal ? "Праздничный завтрак готов! 🎉" : `На столе: ${k} из ${T.goal}`}</p>`;
+  document.querySelectorAll(".tbl-btn").forEach(b => b.onclick = () => {
+    const arr = state.fav[n] ||= [], i = +b.dataset.i, at = arr.indexOf(i), before = arr.length;
+    at >= 0 ? arr.splice(at, 1) : arr.push(i); save(); renderTable(n, t);
+    if(at < 0){ buzz(10); const el = document.querySelector(".tbl-items-on .tbl-put:last-child"); if(el){ const r = el.getBoundingClientRect(); burst(r.left + r.width/2, r.top + r.height/2, 14); } }
+    if(before < T.goal && arr.length >= T.goal){ toast("Праздничный завтрак готов! 🎉"); rain(80); }
+  });
+}
+
+/* ---------- 20 день: барабан идей ---------- */
+let drumShow = -1;
+function renderDrum(n, t){
+  const I = t.ideas, chosen = state.choice[n] || [], cur = I[drumShow];
+  $("drumBox").innerHTML = `<div class="slot" id="slot">${cur ? `<span class="slot-e">${cur.e}</span><b class="slot-n">${cur.n}</b><span class="slot-d">${cur.d}</span>`
+      : `<span class="slot-e">🎲</span><b class="slot-n">Не знаете, что выбрать?</b><span class="slot-d">Крутите барабан — пусть решит случай. Или выберите идею ниже</span>`}</div>
+    <div class="slot-btns"><button class="tpl-open" id="spin">🎲 Крутить барабан</button>${cur ? `<button class="slot-take" id="take" aria-pressed="${chosen.includes(cur.n)}">${chosen.includes(cur.n) ? "✓ Выбрано" : "Берём!"}</button>` : ""}</div>
+    <div class="idea-grid">${I.map((x, i) => `<button class="idea-t${i === drumShow ? " cur" : ""}" data-i="${i}" aria-pressed="${chosen.includes(x.n)}"><span>${x.e}</span>${x.n}</button>`).join("")}</div>`;
+  document.querySelectorAll(".idea-t").forEach(b => b.onclick = () => { drumShow = +b.dataset.i; renderDrum(n, t); buzz(6); });
+  if($("take")) $("take").onclick = () => {
+    const arr = state.choice[n] ||= [], at = arr.indexOf(cur.n); at >= 0 ? arr.splice(at, 1) : arr.push(cur.n); save();
+    if(at < 0){ const r = $("take").getBoundingClientRect(); burst(r.left + r.width/2, r.top, 24); buzz(15); toast(`${cur.e} ${cur.n} — отличный выбор!`); }
+    renderDrum(n, t); renderAnswer(n, t);
+  };
+  $("spin").onclick = () => {
+    const btn = $("spin"); if(btn.disabled) return; btn.disabled = true;
+    let step = 0, total = RM ? 1 : 12 + Math.floor(Math.random()*5), delay = 45;
+    const tick = () => {
+      drumShow = Math.floor(Math.random()*I.length); const c = I[drumShow];
+      $("slot").innerHTML = `<span class="slot-e">${c.e}</span><b class="slot-n">${c.n}</b><span class="slot-d">${c.d}</span>`;
+      $("slot").classList.remove("flip"); void $("slot").offsetWidth; $("slot").classList.add("flip"); buzz(4);
+      if(++step < total){ delay *= 1.14; setTimeout(tick, delay); }
+      else { renderDrum(n, t); const r = $("slot").getBoundingClientRect(); burst(r.left + r.width/2, r.top + 30, 30); buzz([20,40,20]); }
+    };
+    tick();
+  };
+}
+
+/* ---------- 16 день: открытка «Наш момент года» ---------- */
+const THANKS = ["смех","помощь","терпение","компанию","объятия","идеи"];
+function renderMoment(n){
+  const M = state.moment[n] ||= {a:"", thanks:[], other:"", kid:""}, ph = getPhoto(n), year = CONFIG.startDate.slice(0,4);
+  const thanksTxt = () => [...M.thanks, M.other.trim()].filter(Boolean).join(", ");
+  $("mAnswer").innerHTML = `<div class="answer">
+    <div class="ans-head"><span class="ic">📸</span><div><b>Наш момент года</b><small>Заполните — и открытка соберётся сама</small></div><span class="saved" id="savedTag">Сохранено ✓</span></div>
+    <div class="pol">
+      <label class="pol-photo">${ph ? `<img src="${ph}" alt="">` : `<span class="pol-add">📷<br>Добавить фото момента</span>`}<input type="file" accept="image/*" hidden id="polIn"></label>
+      <p class="pol-a">Помнишь, как мы <span id="polA"></span>?</p>
+      <p class="pol-t" id="polTw">Спасибо тебе за <span id="polT"></span> 💛</p>
+      <p class="pol-k" id="polK"></p>
+      <span class="pol-date">декабрь ${year}</span>
+    </div>
+    ${ph ? `<button class="pbtn" id="polDel" style="width:100%;margin-bottom:12px">Убрать фото</button>` : ""}
+    <label class="fld">Помнишь, как мы…<textarea class="ta" id="mA" rows="2" placeholder="…пекли печенье и всё засыпали мукой">${esc(M.a)}</textarea></label>
+    <div class="fld">Спасибо тебе за…<div class="chips" style="margin:8px 0">${THANKS.map(x => `<button class="chip-o th" aria-pressed="${M.thanks.includes(x)}">${x}</button>`).join("")}</div>
+      <input class="li-in" id="mOther" placeholder="или своими словами" value="${esc(M.other)}"></div>
+    <label class="fld">А что вспомнил ребёнок?<textarea class="ta" id="mK" rows="2" placeholder="Можно записать его словами">${esc(M.kid)}</textarea></label>
+  </div>`;
+  const upd = () => {
+    $("polA").textContent = M.a.trim() || "…";
+    const tt = thanksTxt(); $("polT").textContent = tt || "…";
+    $("polK").textContent = M.kid.trim() ? `А ты вспомнил: «${M.kid.trim()}»` : "";
+  };
+  upd();
+  $("mA").oninput = e => { M.a = e.target.value; upd(); save(); };
+  $("mK").oninput = e => { M.kid = e.target.value; upd(); save(); };
+  $("mOther").oninput = e => { M.other = e.target.value; upd(); save(); };
+  document.querySelectorAll(".chip-o.th").forEach(b => b.onclick = () => {
+    const i = M.thanks.indexOf(b.textContent); i >= 0 ? M.thanks.splice(i, 1) : M.thanks.push(b.textContent);
+    b.setAttribute("aria-pressed", i < 0); upd(); save(); if(i < 0) buzz(6); });
+  $("polIn").onchange = async e => { const f = e.target.files[0]; if(!f) return;
+    try{ if(setPhoto(n, await compressImg(f))){ renderMoment(n); const r = document.querySelector(".pol").getBoundingClientRect(); burst(r.left + r.width/2, r.top + 60, 26); }
+      else toast("Не получилось сохранить фото: память браузера заполнена"); }catch(err){ toast("Не получилось открыть это фото"); } };
+  if($("polDel")) $("polDel").onclick = () => { setPhoto(n, null); renderMoment(n); };
+}
+
+/* ---------- 17 день: стена семейного смеха ---------- */
+const LAUGH = { who: ["Мама","Папа","Ребёнок","Все вместе"], emo: ["😂","🤣","🙈","😹","🤪"] };
+let laughWho = "Все вместе", laughEmo = "😂";
+function renderLaughs(n){
+  const L = state.laughs, total = L.reduce((a, x) => a + 1 + (x.ha || 0), 0);
+  const level = total === 0 ? "Пока тихо… 🤫" : total < 4 ? "Хихиканье 🙂" : total < 9 ? "Смех до слёз 😂" : "Семейная комедия! 🎭";
+  $("mAnswer").innerHTML = `<div class="answer">
+    <div class="ans-head"><span class="ic">😂</span><div><b>Наш семейный смех</b><small>Соберите все смешные истории года</small></div><span class="saved" id="savedTag">Сохранено ✓</span></div>
+    <div class="meter"><div class="meter-top"><b>Смехометр</b><span>${level}</span></div><div class="meter-bar"><i style="width:${Math.min(100, total/12*100)}%"></i></div></div>
+    <div class="wall">${L.map((x, i) => `<div class="bub" style="--r:${i % 2 ? 1.5 : -1.5}deg;background:${KW_COLORS[i % KW_COLORS.length]}">
+        <button class="bub-del" data-i="${i}" aria-label="Удалить">×</button>
+        <span class="bub-e">${x.e}</span><p>${esc(x.t)}</p>
+        <div class="bub-foot"><span>${esc(x.who)}</span><button class="bub-ha" data-i="${i}">😂 ${x.ha ? "+" + x.ha : "ха!"}</button></div></div>`).join("") || `<p class="lst-empty">Здесь появятся ваши смешные истории 👇</p>`}</div>
+    <div class="miss-form">
+      <b class="mf-title">Что было смешно?</b>
+      <textarea class="ta" id="lgText" rows="2" placeholder="Например: папа надел шапку задом наперёд и полдня так ходил"></textarea>
+      <div class="mf-who">Кто рассмешил: ${LAUGH.who.map(w => `<button class="who lw" aria-pressed="${w === laughWho}">${w}</button>`).join("")}</div>
+      <div class="mf-who">Насколько смешно: ${LAUGH.emo.map(e => `<button class="who le emo" aria-pressed="${e === laughEmo}">${e}</button>`).join("")}</div>
+      <button class="done-btn" id="lgAdd">Повесить на стену смеха</button>
+    </div></div>`;
+  document.querySelectorAll(".lw").forEach(b => b.onclick = () => { laughWho = b.textContent; document.querySelectorAll(".lw").forEach(x => x.setAttribute("aria-pressed", x === b)); });
+  document.querySelectorAll(".le").forEach(b => b.onclick = () => { laughEmo = b.textContent; document.querySelectorAll(".le").forEach(x => x.setAttribute("aria-pressed", x === b)); });
+  document.querySelectorAll(".bub-ha").forEach(b => b.onclick = () => { const x = L[+b.dataset.i]; x.ha = (x.ha || 0) + 1; save();
+    const r = b.getBoundingClientRect(); burst(r.left + r.width/2, r.top, 10); buzz(8); renderLaughs(n); });
+  document.querySelectorAll(".bub-del").forEach(b => b.onclick = () => { L.splice(+b.dataset.i, 1); save(); renderLaughs(n); });
+  $("lgAdd").onclick = () => { const t = $("lgText").value.trim(); if(!t){ $("lgText").focus(); toast("Сначала запишите, что было смешно 😄"); return; }
+    L.push({t, who: laughWho, e: laughEmo, ha: 0}); save(); renderLaughs(n);
+    const last = document.querySelector(".wall .bub:last-child"); if(last){ last.classList.add("pop"); const r = last.getBoundingClientRect(); burst(r.left + r.width/2, r.top + 20, 30); }
+    buzz([15,40,20]); toast(pick(["Ха-ха! Повесили на стену 😂","Это точно надо запомнить 🤣","Смехометр растёт! 📈"])); };
+}
+
 /* ---------- Форма ответа ---------- */
 const photoKey = n => CONFIG.storageKey + "-photo-" + n;
 function getPhoto(n){ try{ return localStorage.getItem(photoKey(n)); }catch(e){ return null; } }
@@ -1322,6 +1542,8 @@ function autoGrow(ta){ ta.style.height = "auto"; ta.style.height = Math.max(86, 
 function renderAnswer(n, t){
   const type = t.answer || "note", a = ANSWERS[type] || ANSWERS.note;
   if(type === "collection"){ renderCollection(n); return; }
+  if(type === "moment"){ renderMoment(n); return; }
+  if(type === "laughs"){ renderLaughs(n); return; }
   let h = `<div class="answer"><div class="ans-head"><span class="ic">${a.ic}</span><div><b>${a.t}</b><small>Видно только вам</small></div><span class="saved" id="savedTag">Сохранено ✓</span></div>`;
   if(type === "list" || type === "check"){
     h += `<ul class="lst" id="lst"></ul><div class="li-add"><input id="liNew" type="text" placeholder="${a.ph}" enterkeyhint="enter"><button id="liAdd" aria-label="Добавить">+</button></div>`;
@@ -1476,7 +1698,7 @@ function closeModal(toTree){
   if(!current) return;
   $("overlay").classList.remove("show"); document.body.style.overflow = ""; current = null;
   $("mBody").innerHTML = ""; // останавливает видео
-  missEdit = -1;
+  missEdit = -1; drumShow = -1;
   if(toTree === true){ $("tree").scrollIntoView({behavior: RM ? "auto" : "smooth", block:"center"}); setTimeout(render, RM ? 0 : 600); }
   else render();
 }
@@ -1486,10 +1708,11 @@ let tplDay = null;
 function openTpl(n){
   tplDay = n; const T = TEMPLATES[TASKS[n-1].template], vals = state.tpl[n] ||= {};
   $("tplTitle").textContent = TASKS[n-1].material || "Карточка";
-  const card = $("tplCard"); card.innerHTML = `<img src="${tplSrc(T)}" alt="">`;
+  const card = $("tplCard"); card.innerHTML = `<img id="tplBg" src="${tplBase(n, T)}" alt="">`;
+  const fsz = (T.fs || .036) * 100 + "cqw";
   const lh = T.lh || 34; // высота строки на исходной картинке
   T.fields.forEach((f, i) => {
-    if(!Array.isArray(f)){   // галочка: нажатие ставит или убирает ✓
+    if(!Array.isArray(f) && f.t === "tick"){   // галочка: нажатие ставит или убирает ✓
       const b = document.createElement("button"); b.className = "tpl-tick"; b.type = "button";
       Object.assign(b.style, { left: f.x/T.w*100 + "%", top: f.y/T.h*100 + "%", width: f.w/T.w*100 + "%", height: f.h/T.h*100 + "%" });
       b.innerHTML = TICK_SVG; b.setAttribute("aria-pressed", !!vals["f"+i]); b.setAttribute("aria-label", "Отметить");
@@ -1497,8 +1720,26 @@ function openTpl(n){
         store.set(state); flashSaved("tplSaved"); if(on){ buzz(8); const r = b.getBoundingClientRect(); burst(r.left + r.width/2, r.top + r.height/2, 8); } };
       card.appendChild(b); return;
     }
+    if(!Array.isArray(f) && f.t === "area"){   // многострочное поле
+      const ta = document.createElement("textarea"); ta.className = "tpl-in tpl-area"; ta.value = vals["f"+i] || "";
+      Object.assign(ta.style, { left: f.x/T.w*100 + "%", top: f.y/T.h*100 + "%", width: f.w/T.w*100 + "%", height: f.h/T.h*100 + "%", fontSize: fsz });
+      ta.oninput = () => { vals["f"+i] = ta.value; store.set(state); flashSaved("tplSaved"); };
+      card.appendChild(ta); return;
+    }
+    if(!Array.isArray(f) && f.t === "photo"){   // фото или рисунок внутри шаблона
+      const has = !!getTplBg(n), lab = document.createElement("label"); lab.className = "tpl-ph" + (has ? " has" : "");
+      Object.assign(lab.style, { left: f.x/T.w*100 + "%", top: f.y/T.h*100 + "%", width: f.w/T.w*100 + "%", height: f.h/T.h*100 + "%" });
+      lab.innerHTML = `<span>${has ? "📷 Заменить фото" : "📷 Добавить фото<br>или рисунок"}</span><input type="file" accept="image/*" hidden>`;
+      lab.querySelector("input").onchange = async e => { const file = e.target.files[0]; if(!file) return;
+        toast("Вставляем фото в открытку… ✨");
+        try{ const data = await tplPhoto(T, f, file); if(!setTplBg(n, data)){ toast("Не получилось сохранить фото: память браузера заполнена"); return; }
+          $("tplBg").src = data; lab.classList.add("has"); lab.querySelector("span").textContent = "📷 Заменить фото"; flashSaved("tplSaved");
+          const r = lab.getBoundingClientRect(); burst(r.left + r.width/2, r.top + r.height/2, 30); }
+        catch(err){ toast("Не получилось вставить это фото"); } };
+      card.appendChild(lab); return;
+    }
     const [x1, x2, y, kind] = f;
-    const inp = document.createElement("input"); inp.type = "text"; inp.className = "tpl-in";
+    const inp = document.createElement("input"); inp.type = "text"; inp.className = "tpl-in"; inp.style.fontSize = fsz;
     Object.assign(inp.style, { left: x1/T.w*100 + "%", width: (x2-x1)/T.w*100 + "%", top: (y-lh+5)/T.h*100 + "%", height: lh/T.h*100 + "%" });
     if(kind === "date") inp.placeholder = fmt(dayDate(n));
     if(kind === "name") inp.placeholder = "имя";
@@ -1515,17 +1756,23 @@ $("tplDone").onclick = () => { closeTpl(); toast("Карточка сохран�
 $("tplSave").onclick = async () => {
   const n = tplDay, T = TEMPLATES[TASKS[n-1].template], vals = state.tpl[n] || {};
   try{ await document.fonts.load("600 40px Caveat"); }catch(e){}
-  let img; try{ img = await loadImg(tplSrc(T)); }catch(e){ toast("Не получилось загрузить шаблон"); return; }
+  let img; try{ img = await loadImg(tplBase(n, T)); }catch(e){ toast("Не получилось загрузить шаблон"); return; }
   const k = img.naturalWidth / T.w, c = document.createElement("canvas"); c.width = img.naturalWidth; c.height = img.naturalHeight;
-  const g = c.getContext("2d"); g.drawImage(img, 0, 0); g.fillStyle = "#24365C";
+  const g = c.getContext("2d"); g.fillStyle = "#fff"; g.fillRect(0, 0, c.width, c.height); g.drawImage(img, 0, 0); g.fillStyle = "#24365C";
+  const base = c.width * (T.fs || .036);
   T.fields.forEach((f, i) => {
+    if(!Array.isArray(f) && f.t === "photo") return;
+    if(!Array.isArray(f) && f.t === "area"){ const v = (vals["f"+i] || "").trim(); if(!v) return;   // многострочный текст с переносами
+      const x = f.x*k, y = f.y*k, w = f.w*k - 12, h = f.h*k; let fs = base, lines;
+      while(true){ g.font = `600 ${fs}px Caveat, cursive`; lines = wrapText(g, v, w); if(lines.length * fs * 1.15 <= h || fs <= 12) break; fs -= 1; }
+      lines.forEach((ln, j) => g.fillText(ln, x + 6, y + fs * (j + 1) * 1.15 - fs * .2)); return; }
     if(!Array.isArray(f)){ if(!vals["f"+i]) return;   // рисуем галочку
       const x = f.x*k, y = f.y*k, w = f.w*k, h = f.h*k, s = Math.min(w, h), cx = x + w/2, cy = y + h/2;
       g.save(); g.strokeStyle = "#24365C"; g.lineWidth = s*0.13; g.lineCap = g.lineJoin = "round"; g.beginPath();
       g.moveTo(cx - s*0.36, cy + s*0.02); g.lineTo(cx - s*0.1, cy + s*0.3); g.lineTo(cx + s*0.42, cy - s*0.38); g.stroke(); g.restore(); return; }
     const [x1, x2, y, kind] = f;
     const v = (vals["f"+i] || "").trim() || (kind === "date" ? fmt(dayDate(n)) : ""); if(!v) return;
-    let fs = c.width * 0.036; const maxW = (x2 - x1 - 8) * k;
+    let fs = base; const maxW = (x2 - x1 - 8) * k;
     do { g.font = `600 ${fs}px Caveat, cursive`; fs -= 1; } while(g.measureText(v).width > maxW && fs > 12);
     g.fillText(v, (x1 + 5) * k, (y - 7) * k);
   });
@@ -1533,6 +1780,43 @@ $("tplSave").onclick = async () => {
   showImage(url, T.save || "nash-dekabr.jpg");
   burst(innerWidth/2, innerHeight/3, 40);
 };
+function wrapText(g, text, maxW){
+  const out = [];
+  text.split("\n").forEach(par => { let line = "";
+    par.split(/\s+/).forEach(w => { const t = line ? line + " " + w : w; if(g.measureText(t).width > maxW && line){ out.push(line); line = w; } else line = t; });
+    out.push(line); });
+  return out;
+}
+const tplBgKey = n => CONFIG.storageKey + "-tplbg-" + n;
+function getTplBg(n){ try{ return localStorage.getItem(tplBgKey(n)); }catch(e){ return null; } }
+function setTplBg(n, v){ try{ v ? localStorage.setItem(tplBgKey(n), v) : localStorage.removeItem(tplBgKey(n)); return true; }catch(e){ return false; } }
+const tplBase = (n, T) => getTplBg(n) || tplSrc(T);
+async function tplPhoto(T, f, file){
+  const img = await loadImg(tplSrc(T)), W = img.naturalWidth, H = img.naturalHeight, k = W / T.w;
+  const s = Math.min(1, 900 / Math.max(W, H)), w = Math.round(W*s), h = Math.round(H*s);
+  const c = document.createElement("canvas"); c.width = w; c.height = h; const g = c.getContext("2d"); g.drawImage(img, 0, 0, w, h);
+  const d = g.getImageData(0, 0, w, h).data;
+  const rx0 = Math.round(f.x*k*s), ry0 = Math.round(f.y*k*s), rx1 = Math.round((f.x+f.w)*k*s), ry1 = Math.round((f.y+f.h)*k*s);
+  const sx = Math.round((rx0+rx1)/2), sy = Math.round((ry0+ry1)/2), i0 = (sy*w+sx)*4, R = d[i0], G = d[i0+1], B = d[i0+2];
+  const mask = new Uint8Array(w*h), st = [sy*w+sx]; mask[sy*w+sx] = 1; let x0 = w, y0 = h, x1 = 0, y1 = 0;
+  while(st.length){ const p = st.pop(), x = p % w, y = (p - x)/w;
+    if(x < x0) x0 = x; if(x > x1) x1 = x; if(y < y0) y0 = y; if(y > y1) y1 = y;
+    for(const q of [x > rx0 ? p-1 : -1, x < rx1-1 ? p+1 : -1, y > ry0 ? p-w : -1, y < ry1-1 ? p+w : -1])
+      if(q >= 0 && !mask[q]){ const j = q*4; if(Math.abs(d[j]-R) + Math.abs(d[j+1]-G) + Math.abs(d[j+2]-B) < 45){ mask[q] = 1; st.push(q); } } }
+  const m = document.createElement("canvas"); m.width = w; m.height = h; const mg = m.getContext("2d"), md = mg.createImageData(w, h);
+  for(let i = 0; i < w*h; i++) if(mask[i]) md.data[i*4+3] = 255; mg.putImageData(md, 0, 0);
+  const m2 = document.createElement("canvas"); m2.width = w; m2.height = h; const g2 = m2.getContext("2d");
+  for(const [dx, dy] of [[0,0],[2,0],[-2,0],[0,2],[0,-2],[2,2],[-2,-2],[2,-2],[-2,2]]) g2.drawImage(m, dx, dy);   // закрываем мелкие дырочки по краю
+  const url = URL.createObjectURL(file); let ph; try{ ph = await loadImg(url); } finally { URL.revokeObjectURL(url); }
+  const S = Math.min(1, 1600 / Math.max(W, H)), CW = Math.round(W*S), CH = Math.round(H*S), q = S / s;
+  const out = document.createElement("canvas"); out.width = CW; out.height = CH; const o = out.getContext("2d");
+  o.fillStyle = "#fff"; o.fillRect(0, 0, CW, CH); o.drawImage(img, 0, 0, CW, CH);
+  const lay = document.createElement("canvas"); lay.width = CW; lay.height = CH; const l = lay.getContext("2d");
+  const bx = (x0-2)*q, by = (y0-2)*q, bw = (x1-x0+5)*q, bh = (y1-y0+5)*q, sc = Math.max(bw/ph.width, bh/ph.height);
+  l.drawImage(ph, bx + (bw - ph.width*sc)/2, by + (bh - ph.height*sc)/2, ph.width*sc, ph.height*sc);
+  l.globalCompositeOperation = "destination-in"; l.drawImage(m2, 0, 0, CW, CH); o.drawImage(lay, 0, 0);
+  return out.toDataURL("image/jpeg", 0.86);
+}
 function showImage(url, name){ $("tplResImg").src = url; $("tplDl").href = url; $("tplDl").download = name || "kartochka.png"; $("tplRes").classList.add("show"); }
 $("tplResClose").onclick = () => $("tplRes").classList.remove("show");
 
@@ -1550,7 +1834,7 @@ $("resetBtn").onclick = () => {
   const btn = $("resetBtn");
   if(!resetArmed){ resetArmed = true; btn.textContent = "Точно удалить все отметки и заметки? Нажмите ещё раз";
     setTimeout(()=>{ resetArmed=false; btn.textContent="Сбросить мои отметки и заметки"; },3500); return; }
-  state = {}; normState(); store.set(state); for(let i=1;i<=CONFIG.days;i++) setPhoto(i, null); prevLit = null; resetArmed=false; btn.textContent="Сбросить мои отметки и заметки"; render(); toast("Готово, начинаем с чистого листа");
+  state = {}; normState(); store.set(state); for(let i=1;i<=CONFIG.days;i++){ setPhoto(i, null); setTplBg(i, null); } prevLit = null; resetArmed=false; btn.textContent="Сбросить мои отметки и заметки"; render(); toast("Готово, начинаем с чистого листа");
 };
 window.addEventListener("hashchange", () => location.reload());
 
@@ -1702,4 +1986,5 @@ render();
 </script>
 </body>
 </html>
+
 
